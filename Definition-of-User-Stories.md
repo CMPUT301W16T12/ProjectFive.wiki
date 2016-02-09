@@ -42,6 +42,7 @@ USER PROFILE
 US 03.01.01
 In User Profile page, it shows username and contact info. 
 USER PROFILE
+
 |Name| User Contact Information|
 |----|--------------|
 |Participating Actors| User 
@@ -50,12 +51,9 @@ USER PROFILE
 |Precondition| User has a profile|
 |Postcondition| User has updated his or her profile
 |Basic Flow|  |
-|1| User is on main page |
+|1| User is on main page 
 |2| User clicks on 'User Profile' button|
-|3| System opens new page with more user information|
-|4| |
-|5| |
-|6| |
+|3| System opens new page with more user information
 
 US 03.02.01
 In User Profile page, click on 'Edit' to edit contact information.
@@ -77,6 +75,7 @@ In User Profile page, click on 'Edit' to edit contact information.
 
 US 03.03.01
 In the List, each item has owner's user name besides and click on th user name to show owner's contact information.
+
 |Name| Item listed with Username|
 |----|--------------|
 |Participating Actors| User
@@ -88,9 +87,8 @@ In the List, each item has owner's user name besides and click on th user name t
 |1| User is on the List page|
 |2| User clicks on the username along side with an item |
 |3| System changes the view to a picture of the item and ower's contact information below the picture|
-|4| |
-|5| |
-|6| |
+
+
 SEARCHING
 
 US 04.01.01
