@@ -7,6 +7,20 @@ Main menu has 3 options: Search, User Account, Borrowed.
 THINGS:
 US 01.01.01
 Inside User page, click on the '+' button opens to activity to input a BOOK object with a Title and Description (possibly Genre, author, etc later).
+|Name|AddBook|
+|----|--------------|
+|Participating Actors|Owner 
+|Goal|Add Book to list of owned Books|
+|Trigger|Owner Clicks on '+' button
+|Precondition|Owner inside User page and wants to add book|
+|Postcondition|On Success, book is added to user's list of owned books, and is available for bidding
+|Basic Flow|  |
+|1|Owner is inside User Page
+|2|Owner clicks '+' to add book|
+|3|System opens new page with entry spaces for Title and Description
+|4|Owner enters title and description|
+|5|Owner clicks 'add'|
+|6|book is added to user's list of owned books, and is available for bidding|
 
 US 01.02.01
 Inside User page, click on 'My Book' button, it will show a list of items with Title, Status (by color: green, yellow, red) and a description.
@@ -46,4 +60,3 @@ In list of all available items, user clicks the desired book to see it's descrip
 US 05.01.01
 
 In the thing's page, user clicks bit, and a poppup appears to decide the monetary rate. after the rate is entered, the user clicks "bid" to bid on the item with the inputed rate.
-
