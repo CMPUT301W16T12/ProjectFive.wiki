@@ -31,15 +31,19 @@ US 03.02.01
 In User Profile page, click on 'Edit' to edit contact information.
 
 US 03.03.01
-In the List, each item has owner's username besides and click on th username to show owner's contact information.
+In the List, each item has owner's user name besides and click on th user name to show owner's contact information.
 
 SEARCHING
 
 US 04.01.01
 
-In Search page, input keywords to show a list of available items with either green or yellow status. 
+In Search page, user inputs keywords to show a list of available items with either green or yellow status. 
 
 US 04.02.01
 
+In list of all available items, user clicks the desired book to see it's description, along with availability and owner
 
+US 05.01.01
+
+In the thing's page, user clicks bit, and a poppup appears to decide the monetary rate. after the rate is entered, the user clicks "bid" to bid on the item with the inputed rate.
 
