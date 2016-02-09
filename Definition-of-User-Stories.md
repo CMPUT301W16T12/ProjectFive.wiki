@@ -7,6 +7,7 @@ Main menu has 3 options: Search, User Account, Borrowed.
 THINGS:
 US 01.01.01
 Inside User page, click on the '+' button opens to activity to input a BOOK object with a Title and Description (possibly Genre, author, etc later).
+
 |Name|AddBook|
 |----|--------------|
 |Participating Actors|Owner 
