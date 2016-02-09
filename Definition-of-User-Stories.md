@@ -41,13 +41,56 @@ In Main menu, click on 'Search', an owner or borrower can find items with displa
 USER PROFILE
 US 03.01.01
 In User Profile page, it shows username and contact info. 
+USER PROFILE
+|Name| User Contact Information|
+|----|--------------|
+|Participating Actors| User 
+|Goal| Get to the user profile with username and contact information|
+|Trigger| User cllicks on "User Profile" button
+|Precondition| User has a profile|
+|Postcondition| User has updated his or her profile
+|Basic Flow|  |
+|1| User is on main page |
+|2| User clicks on 'User Profile' button|
+|3| System opens new page with more user information|
+|4| |
+|5| |
+|6| |
 
 US 03.02.01
 In User Profile page, click on 'Edit' to edit contact information.
 
+|Name| Edit User Profile |
+|----|--------------|
+|Participating Actors| User
+|Goal| User can edit his or her profile |
+|Trigger| User clicks on 'Edit' |
+|Precondition| User inisde Profile age and wants to edit the informtion |
+|Postcondition| On Success, user profile is edited
+|Basic Flow|  
+|1| User is one Profile page|
+|2| User clicks on 'Edit' button|
+|3| System changes the page to Editing view|
+|4| User changes contact infomation (User not allow to change usernme|
+|5| User clicks 'Save'|
+|6| Profile is updated with the view of edited info|
+
 US 03.03.01
 In the List, each item has owner's user name besides and click on th user name to show owner's contact information.
-
+|Name| Item listed with Username|
+|----|--------------|
+|Participating Actors| User
+|Goal| Get more informaion about the owner of the listed items|
+|Trigger| User clicks on the username besides the item on the list
+|Precondition| User is on a page with a List of items|
+|Postcondition| User has the owner's contact info from selected item
+|Basic Flow|  |
+|1| User is on the List page|
+|2| User clicks on the username along side with an item |
+|3| System changes the view to a picture of the item and ower's contact information below the picture|
+|4| |
+|5| |
+|6| |
 SEARCHING
 
 US 04.01.01
