@@ -1,7 +1,3 @@
-Goals: a mobile app that allows owners to record the BOOK they have and share them with borrowers. 
-
-A user can be both an owner and/or a borrower in exchange of money from bidding. Book status would be available upon post and during the auction, and unavailable when is borrowed. 
-
 App begins with a page of login and registration buttons. (User must have an account in order to use the app)
 
 After user login, it will direct to main menu:
