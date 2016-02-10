@@ -1,9 +1,11 @@
+_**TODO: Add test cases and exceptions**_
+
 App begins with a page of login and registration buttons. (User must have an account in order to use the app)
 
 After user login, it will direct to main menu:
 
 Main menu has 3 options: Search, User Account, Borrowed.
-**TODO: Add test cases and exceptions**
+
 THINGS:
 US 01.01.01
 Inside User page, click on the '+' button opens to activity to input a book object with a Title and Description (possibly Genre, author, etc later).
@@ -30,7 +32,7 @@ Inside User page, click on the '+' button opens to activity to input a book obje
 US 01.02.01
 Inside User page, click on 'My Books' button, it will show a list of books with Title, Status (by color: green, yellow, red) and a description.
 
-|Case Name|View Books|
+|Case Name|ViewBooks|
 |----|--------------|
 |Participating Actors|Owner 
 |Goal|Show list of owner's items with status and description|
@@ -38,16 +40,32 @@ Inside User page, click on 'My Books' button, it will show a list of books with 
 |Precondition|Owner inside User page and wants to view own books|
 |Postcondition|On Success, list of books with title, status, and description will be shown
 |Basic Flow|  |
-|1|Owner is inside User Page
+|1|Owner is on main page and clicks 'User Account'
+|2|Owner clicks 'My Books' to view books|
+|3|Owner is on 'My Books' and selects one book in the list
+|4|Owner is directed to the selected book page with a further description and status displayed|
+|Exceptions| 
+|3.0|There are no listed books|
+|3.1|Owner clicks on empty list and is prompted to add book listing
+
+US 01.03.01
+Inside the List, select an item and it will direct to an item page showing Status and  Description (possibly with a list of bidding record)
+
+|Case Name|ViewBookDescription|
+|----|--------------|
+|Participating Actors|Owner 
+|Goal|Show selected book description and status on separate page|
+|Trigger|Owner clicks on one item while on 'My Books' page
+|Precondition|Owner inside 'My Books' page and wants to see more detailed description|
+|Postcondition|On Success, page with one book description and status will be shown
+|Basic Flow|  |
+|1|Owner is inside 'My Books'
 |2|Owner clicks 'My Books' to view books|
 |3|System opens books page, each book listed with a title, status, and description
 |4|Owner may view as they please|
 |Exceptions| 
 |3.0|There are no listed books|
 |3.1|Owner goes back to user page
-
-US 01.03.01
-Inside the List, select an item and it will direct to an item page showing Status and  Description (possibly with a list of bidding record)
 
 US 01.04.01
 Inside the Item page, click on 'Edit' to make changes.
