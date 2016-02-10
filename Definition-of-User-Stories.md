@@ -8,7 +8,7 @@ THINGS:
 US 01.01.01
 Inside User page, click on the '+' button opens to activity to input a book object with a Title and Description (possibly Genre, author, etc later).
 
-|Name|AddBook|
+|Case Name|AddBook|
 |----|--------------|
 |Participating Actors|Owner 
 |Goal|Add Book to list of owned Books|
@@ -26,7 +26,7 @@ Inside User page, click on the '+' button opens to activity to input a book obje
 US 01.02.01
 Inside User page, click on 'My Books' button, it will show a list of books with Title, Status (by color: green, yellow, red) and a description.
 
-|Name|AddBook|
+|Case Name|View Books|
 |----|--------------|
 |Participating Actors|Owner 
 |Goal|Show list of owner's items with status and description|
@@ -55,7 +55,7 @@ USER PROFILE:
 US 03.01.01
 In User Profile page, it shows username and contact info. 
 
-|Name| User Contact Information|
+|Case Name| User Contact Information|
 |----|--------------|
 |Participating Actors| User 
 |Goal| Get to the user profile with username and contact information|
@@ -70,7 +70,7 @@ In User Profile page, it shows username and contact info.
 US 03.02.01
 In User Profile page, click on 'Edit' to edit contact information.
 
-|Name| Edit User Profile |
+|Case Name| Edit User Profile |
 |----|--------------|
 |Participating Actors| User
 |Goal| User can edit his or her profile |
@@ -88,7 +88,7 @@ In User Profile page, click on 'Edit' to edit contact information.
 US 03.03.01
 In the List, each item has owner's user name besides and click on th user name to show owner's contact information.
 
-|Name| Item listed with Username|
+|Case Name| Item listed with Username|
 |----|--------------|
 |Participating Actors| User
 |Goal| Get more informaion about the owner of the listed items|
