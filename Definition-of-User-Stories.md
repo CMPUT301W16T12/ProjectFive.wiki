@@ -32,7 +32,7 @@ Inside User page, click on the '+' button opens to activity to input a book obje
 US 01.02.01
 Inside User page, click on 'My Books' button, it will show a list of books with Title, Status (by color: green, yellow, red) and a description.
 
-|Case Name|ViewBookDescription|
+|Case Name|ViewBooks|
 |----|--------------|
 |Participating Actors|Owner 
 |Goal|Show list of owner's items with status and description|
@@ -52,7 +52,7 @@ Inside User page, click on 'My Books' button, it will show a list of books with 
 US 01.03.01
 Inside the List, select an item and it will direct to an item page showing Status and  Description (possibly with a list of bidding record)
 
-|Case Name|ViewBooks|
+|Case Name|ViewBookDescription|
 |----|--------------|
 |Participating Actors|Owner 
 |Goal|Show selected book description and status on separate page|
@@ -71,6 +71,24 @@ Inside the List, select an item and it will direct to an item page showing Statu
 
 US 01.04.01
 Inside the Item page, click on 'Edit' to make changes.
+
+|Case Name|EditBookDescription|
+|----|--------------|
+|Participating Actors|Owner 
+|Goal|Edit selected book description on separate page|
+|Trigger|Owner clicks on 'Edit' on description page
+|Precondition|Owner inside unique book description page|
+|Postcondition|On Success, editable page containing information on selected book page will open
+|Basic Flow|  |
+|1|Owner is on main page and clicks 'User Account'
+|2|Owner clicks 'My Books' to view books|
+|3|Owner is on 'My Books' and selects one book in the list
+|4|Owner is directed to the editable selected book page|
+|5|Owner may edit, and change pre-existing listing information
+|Exceptions| 
+|3.0|Owner has no books in list to select|
+|3.1|Owner clicks empty list
+|3.2|Owner clicks on empty list and is prompted to add book listing|
 
 US 01.05.01
 Inside the Item page, click on 'Delete' to make remove item from the List.
