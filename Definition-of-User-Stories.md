@@ -76,16 +76,17 @@ Inside the Item page, click on 'Edit' to make changes.
 |----|--------------|
 |Participating Actors|Owner 
 |Goal|Edit selected book description on separate page|
-|Trigger|Owner clicks on 'Edit' on description page
+|Trigger|Owner clicks on 'Edit' button on item description page
 |Precondition|Owner inside unique book description page|
 |Postcondition|On Success, editable page containing information on selected book page will open
 |Basic Flow|  |
 |1|Owner is on main page and clicks 'User Account'
 |2|Owner clicks 'My Books' to view books|
 |3|Owner is on 'My Books' and selects one book in the list
-|4|Owner is directed to the editable selected book page|
-|5|Owner may edit, and change pre-existing listing information
-|Exceptions| 
+|4|Owner is directed to the  selected book page|
+|5|Owner clicks 'Edit' button at the bottom of the page
+|6|Owner is directed to editable description page where they can edit and change book information|
+|Exceptions
 |3.0|Owner has no books in list to select|
 |3.1|Owner clicks empty list
 |3.2|Owner clicks on empty list and is prompted to add book listing|
