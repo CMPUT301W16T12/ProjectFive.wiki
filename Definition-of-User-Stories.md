@@ -90,6 +90,8 @@ Inside the Item page, click on 'Edit' to make changes.
 |3.0|Owner has no books in list to select|
 |3.1|Owner clicks empty list
 |3.2|Owner clicks on empty list and is prompted to add book listing|
+|6.0|Owner deletes one field of information to leave it blank
+|6.1|Owner attempts to save edit with empty field but is prompted to fill|
 
 US 01.05.01
 Inside the Item page, click on 'Delete' to make remove item from the List.
