@@ -129,40 +129,40 @@ In the thing's page, user clicks bit, and a pop-up appears to decide the monetar
 
 US 05.02.01
 
-	Borrower in user profile, borrower clicks on 'my bids' button', borrower is shown list of stuff that he/she bidded on
+Borrower in user profile, borrower clicks on 'my bids' button', borrower is shown list of stuff that he/she bidded on
 
 US 05.03.01
 
-	when borrower places bid, owner recieves a push notification saying that the book has a new bid placed on it. clicking the notification will send the owner to the book's page showing the bids on it.
+When borrower places bid, owner recieves a push notification saying that the book has a new bid placed on it. clicking the notification will send the owner to the book's page showing the bids on it.
 
 US 05.04.01
 
-	owner in user profile, owner clicks on my books 'library', owner clicks on filter-by, owner gets a popup asking to choose any/all of 3 filters corresponding to the status, owner chooses 'Bidded' and 'ok', owner is shown list of only his books that have a bidded status
+Owner in user profile, owner clicks on my books 'library', owner clicks on filter-by, owner gets a popup asking to choose any/all of 3 filters corresponding to the status, owner chooses 'Bidded' and 'ok', owner is shown list of only his books that have a bidded status
 
 US 05.05.01
 
-	owner in my books 'library', owner selects book to view, book page is shown. If book is bidded on, the book page shows the bids.
+Owner in my books 'library', owner selects book to view, book page is shown. If book is bidded on, the book page shows the bids.
 
 US 05.06.01
 
-	owner in book page, owner selects bid, popup apears asking to accept or decline, owner chooses accept, book is set to borowed, all other bids auto decline, borrower recieves notification that bid has been accepted.
+Owner in book page, owner selects bid, popup apears asking to accept or decline, owner chooses accept, book is set to borowed, all other bids auto decline, borrower recieves notification that bid has been accepted.
 
 US 05.07.01
 
-	owner in book page, owner selects bid, popup apears asking to accept or decline, owner chooses decline, bid removed from bids list, borrower recieves notification saying that the bid was declined
+Owner in book page, owner selects bid, popup apears asking to accept or decline, owner chooses decline, bid removed from bids list, borrower recieves notification saying that the bid was declined
 
 US 06.01.01
 
-	borrower in user page, borrower clicks on 'borrowed books', list with all currently borrowed books is shown,user clicks on book to see description, owner, and rate at which the book is borrowed
+Borrower in user page, borrower clicks on 'borrowed books', list with all currently borrowed books is shown,user clicks on book to see description, owner, and rate at which the book is borrowed
 
 US 06.02.01
 
-	owner in user profile, owner clicks on my books 'library', owner clicks on filter-by, owner gets a popup asking to choose any/all of 3 filters corresponding to the status, owner chooses 'Borrowed' and 'ok', owner is shown list of only his books that have a borrowed status, owner clicks on book to see description, borrower, and rate.
+Owner in user profile, owner clicks on my books 'library', owner clicks on filter-by, owner gets a popup asking to choose any/all of 3 filters corresponding to the status, owner chooses 'Borrowed' and 'ok', owner is shown list of only his books that have a borrowed status, owner clicks on book to see description, borrower, and rate.
 
 US 07.01.01
 
-	owner in my books 'library' list, owner clicks on borrowed book, owner clicks on returned, book is set to available and the bid rate is cleared.
+Owner in my books 'library' list, owner clicks on borrowed book, owner clicks on returned, book is set to available and the bid rate is cleared.
 
 US 08.01.01
 
-	owner in my books 'library' list, owner clicks on '+', entry page is shown with boxes to enter info, owner enters info and clicks 'add', message popup saying "user is offline, new books will be added when online", book is shown on list with pending status, when owner connects, book changes from pending to available.
+Owner in my books 'library' list, owner clicks on '+', entry page is shown with boxes to enter info, owner enters info and clicks 'add', message popup saying "user is offline, new books will be added when online", book is shown on list with pending status, when owner connects, book changes from pending to available.
