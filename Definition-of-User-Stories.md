@@ -6,7 +6,7 @@ After user login, it will direct to main menu:
 
 Main menu has 3 options: Search, User Account, Borrowed.
 
-THINGS:
+**THINGS:**
 US 01.01.01
 Inside User page, click on the '+' button opens to activity to input a book object with a Title and Description (possibly Genre, author, etc later).
 
@@ -49,7 +49,6 @@ Inside User page, click on 'My Books' button, it will show a list of books with 
 |3.1|Owner goes back to user page
 
 
-
 US 01.03.01
 Inside the List, select an item and it will direct to an item page showing Status and  Description (possibly with a list of bidding record)
 
@@ -79,7 +78,7 @@ Inside the Item page, click on 'Delete' to make remove item from the List.
 US 02.01.01
 In Main menu, click on 'Search', an owner or borrower can find items with display of Status for each item. 
 
-USER PROFILE:
+**USER PROFILE:**
 US 03.01.01
 In User Profile page, it shows username and contact info. 
 
@@ -129,7 +128,7 @@ In the List, each item has owner's user name besides and click on th user name t
 |3| System changes the view to a picture of the item and ower's contact information below the picture|
 
 
-SEARCHING:
+**SEARCHING:**
 US 04.01.01
 
 In Search page, user inputs keywords to show a list of available items with either green or yellow status. 
@@ -150,7 +149,7 @@ US 04.02.01
 
 In list of all available items, user clicks the desired book to see it's description, along with availability and owner
 
-BIDDING:
+**BIDDING:**
 US 05.01.01
 
 In the thing's page, user clicks bit, and a pop-up appears to decide the monetary rate. after the rate is entered, the user clicks "bid" to bid on the item with the inputed rate.
@@ -179,7 +178,7 @@ US 05.07.01
 
 Owner in book page, owner selects bid, popup apears asking to accept or decline, owner chooses decline, bid removed from bids list, borrower recieves notification saying that the bid was declined
 
-BORROWING:
+**BORROWING:**
 US 06.01.01
 
 Borrower in user page, borrower clicks on 'borrowed books', list with all currently borrowed books is shown,user clicks on book to see description, owner, and rate at which the book is borrowed
@@ -188,12 +187,12 @@ US 06.02.01
 
 Owner in user profile, owner clicks on my books 'library', owner clicks on filter-by, owner gets a popup asking to choose any/all of 3 filters corresponding to the status, owner chooses 'Borrowed' and 'ok', owner is shown list of only his books that have a borrowed status, owner clicks on book to see description, borrower, and rate.
 
-RETURNING:
+**RETURNING:**
 US 07.01.01
 
 Owner in my books 'library' list, owner clicks on borrowed book, owner clicks on returned, book is set to available and the bid rate is cleared.
 
-OFFLINE BEHAVIOUR:
+**OFFLINE BEHAVIOUR:**
 US 08.01.01
 
 Owner in my books 'library' list, owner clicks on '+', entry page is shown with boxes to enter info, owner enters info and clicks 'add', message popup saying "user is offline, new books will be added when online", book is shown on list with pending status, when owner connects, book changes from pending to available.
