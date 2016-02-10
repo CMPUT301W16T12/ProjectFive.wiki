@@ -20,8 +20,12 @@ Inside User page, click on the '+' button opens to activity to input a book obje
 |2|Owner clicks '+' to add book|
 |3|System opens new page with entry spaces for Title and Description
 |4|Owner enters title and description|
-|5|Owner clicks 'add'|
+|5|Owner clicks 'add'
 |6|book is added to user's list of owned books, and is available for bidding|
+|Exceptions| 
+|4.0|Owner doesn't enter data|
+|4.1|Owner clicks 'add'
+|4.2|Error message telling owner the entry must fill title and description|
 
 US 01.02.01
 Inside User page, click on 'My Books' button, it will show a list of books with Title, Status (by color: green, yellow, red) and a description.
@@ -38,6 +42,9 @@ Inside User page, click on 'My Books' button, it will show a list of books with 
 |2|Owner clicks 'My Books' to view books|
 |3|System opens books page, each book listed with a title, status, and description
 |4|Owner may view as they please|
+|Exceptions| 
+|3.0|There are no listed books|
+|3.1|Owner goes back to user page
 
 US 01.03.01
 Inside the List, select an item and it will direct to an item page showing Status and  Description (possibly with a list of bidding record)
