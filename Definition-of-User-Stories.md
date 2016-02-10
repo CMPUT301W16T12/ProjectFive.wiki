@@ -107,6 +107,18 @@ US 04.01.01
 
 In Search page, user inputs keywords to show a list of available items with either green or yellow status. 
 
+|Name| Seach by Keywords|
+|----|--------------|
+|Participating Actors| User
+|Goal| User find a list of avaliable items by input keywords  |
+|Trigger| User clicks on 'Search' button|
+|Precondition| User is inside the Search page with EditView for input |
+|Postcondition| On Success, user finds a list of avaliable items on the page.
+|Basic Flow|  
+|1| User is on Search page|
+|2| User types in keywords and clicks on 'Search' button|
+|3| System takes in inputed keywords and shows on a page with a list of avaliable items with green or yellow status besides each item|
+
 US 04.02.01
 
 In list of all available items, user clicks the desired book to see it's description, along with availability and owner
