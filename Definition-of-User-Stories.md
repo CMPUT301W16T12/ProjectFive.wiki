@@ -3,7 +3,7 @@ App begins with a page of login and registration buttons. (User must have an acc
 After user login, it will direct to main menu:
 
 Main menu has 3 options: Search, User Account, Borrowed.
-
+**TODO: Add test cases and exceptions**
 THINGS:
 US 01.01.01
 Inside User page, click on the '+' button opens to activity to input a book object with a Title and Description (possibly Genre, author, etc later).
