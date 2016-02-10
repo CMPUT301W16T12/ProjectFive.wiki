@@ -6,7 +6,7 @@ Main menu has 3 options: Search, User Account, Borrowed.
 
 THINGS:
 US 01.01.01
-Inside User page, click on the '+' button opens to activity to input a BOOK object with a Title and Description (possibly Genre, author, etc later).
+Inside User page, click on the '+' button opens to activity to input a book object with a Title and Description (possibly Genre, author, etc later).
 
 |Name|AddBook|
 |----|--------------|
@@ -24,10 +24,23 @@ Inside User page, click on the '+' button opens to activity to input a BOOK obje
 |6|book is added to user's list of owned books, and is available for bidding|
 
 US 01.02.01
-Inside User page, click on 'My Book' button, it will show a list of items with Title, Status (by color: green, yellow, red) and a description.
+Inside User page, click on 'My Books' button, it will show a list of books with Title, Status (by color: green, yellow, red) and a description.
+
+|Name|AddBook|
+|----|--------------|
+|Participating Actors|Owner 
+|Goal|Show list of owner's items with status and description|
+|Trigger|Owner clicks on 'My Books'
+|Precondition|Owner inside User page and wants to view own books|
+|Postcondition|On Success, list of books with title, status, and description will be shown
+|Basic Flow|  |
+|1|Owner is inside User Page
+|2|Owner clicks 'My Books' to view books|
+|3|System opens books page, each book listed with a title, status, and description
+|4|Owner may view as they please|
 
 US 01.03.01
-Inside the List, select an item and it will direct to an item page showing Status and  Desciption (possibly with a list of bidding record)
+Inside the List, select an item and it will direct to an item page showing Status and  Description (possibly with a list of bidding record)
 
 US 01.04.01
 Inside the Item page, click on 'Edit' to make changes.
@@ -38,16 +51,15 @@ Inside the Item page, click on 'Delete' to make remove item from the List.
 US 02.01.01
 In Main menu, click on 'Search', an owner or borrower can find items with display of Status for each item. 
 
-USER PROFILE
+USER PROFILE:
 US 03.01.01
 In User Profile page, it shows username and contact info. 
-USER PROFILE
 
 |Name| User Contact Information|
 |----|--------------|
 |Participating Actors| User 
 |Goal| Get to the user profile with username and contact information|
-|Trigger| User cllicks on "User Profile" button
+|Trigger| User clicks on "User Profile" button
 |Precondition| User has a profile|
 |Postcondition| User has updated his or her profile
 |Basic Flow|  |
@@ -89,7 +101,7 @@ In the List, each item has owner's user name besides and click on th user name t
 |3| System changes the view to a picture of the item and ower's contact information below the picture|
 
 
-SEARCHING
+SEARCHING:
 
 US 04.01.01
 
@@ -101,4 +113,4 @@ In list of all available items, user clicks the desired book to see it's descrip
 
 US 05.01.01
 
-In the thing's page, user clicks bit, and a poppup appears to decide the monetary rate. after the rate is entered, the user clicks "bid" to bid on the item with the inputed rate.
+In the thing's page, user clicks bit, and a pop-up appears to decide the monetary rate. after the rate is entered, the user clicks "bid" to bid on the item with the inputed rate.
