@@ -495,7 +495,9 @@ _**OFFLINE BEHAVIOUR:**_
 
 >As an owner, I want to define new things while offline, and push the additions once I get connectivity.
 
-Owner creates a book that will sync to the database when Online.
+
+owner in my books 'library' list, owner clicks on '+', entry page is shown with boxes to enter info, owner clicks 'add', message popup saying "user is offline, new books will be added when online", book is shown on list with pending status, when owner connects, book changes from pending to available.
+
 
 |Case Name| Offline|
 |----|--------------|
