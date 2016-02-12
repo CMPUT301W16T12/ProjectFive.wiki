@@ -209,7 +209,7 @@ In User Profile page, click on 'Edit' to edit contact information.
 |4.1| System prompts owner to fill empty boxes
 
 
-US 03.03.01
+**US 03.03.01**
 In the List, each item has owner's user name besides and click on th user name to show owner's contact information.
 
 |Case Name| Item listed with Username|
@@ -228,7 +228,7 @@ In the List, each item has owner's user name besides and click on th user name t
 
 
 _**SEARCHING:**_
-US 04.01.01
+**US 04.01.01**
 
 In Search page, user inputs keywords to show a list of available items with either green or yellow status. 
 
@@ -247,7 +247,7 @@ In Search page, user inputs keywords to show a list of available items with eith
 |2.0|Keyword results with no item|
 |2.1|Message showing 'zero item please search again'
 
-US 04.02.01
+**US 04.02.01**
 
 In list of all available items, user clicks the desired book to see it's description, along with availability and owner
 
@@ -267,7 +267,7 @@ In list of all available items, user clicks the desired book to see it's descrip
 
 
 _**BIDDING:**_
-US 05.01.01
+**US 05.01.01**
 
 In the thing's page, user clicks bid, and a pop-up appears to decide the monetary rate. after the rate is entered, the user clicks "bid" to bid on the item with the inputed rate.
 
@@ -290,7 +290,7 @@ In the thing's page, user clicks bid, and a pop-up appears to decide the monetar
 |5.1|Pop up warning tells the borrower what the minimum bid is acceptable
 
 
-US 05.02.01
+**S 05.02.01**
 
 Borrower in user profile, borrower clicks on 'my bids' button', borrower is shown list of stuff that they have bidded on
 
@@ -309,7 +309,7 @@ Borrower in user profile, borrower clicks on 'my bids' button', borrower is show
 |3.0|Borrower has made no bids, page prompts user to search books to find something to bid on|
 
 
-US 05.03.01
+**US 05.03.01**
 
 When borrower places bid, owner recieves a push notification saying that the book has a new bid placed on it. clicking the notification will send the owner to the book's page showing the bids on it.
 
@@ -327,13 +327,13 @@ When borrower places bid, owner recieves a push notification saying that the boo
 |Exceptions| 
 |-------|
 
-US 05.04.01
+**US 05.04.01**
 
 Owner in user profile, owner clicks on my books 'library', owner clicks on filter-by, owner gets a popup asking to choose any/all of 3 filters corresponding to the status, owner chooses 'Bidded' and 'ok', owner is shown list of only books that have a bidded status
 
 >>> NEEDS CLARIFICATION
 
-US 05.05.01
+**US 05.05.01**
 
 Owner in my books 'library', owner selects book to view, book page is shown. If book is bidded on, the book page shows the bids.
 
@@ -352,7 +352,7 @@ Owner in my books 'library', owner selects book to view, book page is shown. If 
 |Exceptions| 
 |-------|
 
-US 05.06.01
+**US 05.06.01**
 
 Owner in book page, owner selects bid, popup apears asking to accept or decline, owner chooses accept, book is set to borowed, all other bids auto decline, borrower recieves notification that bid has been accepted.
 
@@ -373,7 +373,7 @@ Owner in book page, owner selects bid, popup apears asking to accept or decline,
 |Exceptions
 |3.0|no bids made, nothing to select|
 
-US 05.07.01
+**US 05.07.01**
 
 Owner in book page, owner selects bid, popup apears asking to accept or decline, owner chooses decline, bid removed from bids list, borrower recieves notification saying that the bid was declined
 
@@ -397,7 +397,7 @@ Owner in book page, owner selects bid, popup apears asking to accept or decline,
 |6.1|bidding list now empty|
 
 _**BORROWING:**_
-US 06.01.01
+**US 06.01.01**
 
 Borrower in user page, borrower clicks on 'borrowed books', list with all currently borrowed books is shown,user clicks on book to see description, owner, and rate at which the book is borrowed
 
@@ -418,7 +418,7 @@ Borrower in user page, borrower clicks on 'borrowed books', list with all curren
 |3.0|borrower is borrowing no books yet|
 |3.1|borrower is prompted to search for books to borrow
 
-US 06.02.01
+**US 06.02.01**
 
 Owner in user profile, owner clicks on my books 'library', owner clicks on filter-by, owner gets a popup asking to choose any/all of 3 filters corresponding to the status, owner chooses 'Borrowed' and 'ok', owner is shown list of only his books that have a borrowed status, owner clicks on book to see description, borrower, and rate.
 
@@ -440,7 +440,7 @@ Owner in user profile, owner clicks on my books 'library', owner clicks on filte
 
 
 _**RETURNING:**_
-US 07.01.01
+**US 07.01.01**
 
 Owner in my books 'library' list, owner clicks on borrowed book, owner clicks on returned, book is set to available and the bid rate is cleared.
 
@@ -458,7 +458,7 @@ Owner in my books 'library' list, owner clicks on borrowed book, owner clicks on
 |Exceptions| 
 
 _**OFFLINE BEHAVIOUR:**_
-US 08.01.01
+**US 08.01.01**
 
 Owner in my books 'library' list, owner clicks on '+', entry page is shown with boxes to enter info, owner enters info and clicks 'add', message popup saying "user is offline, new books will be added when online", book is shown on list with pending status, when owner connects, book changes from pending to available.
 
