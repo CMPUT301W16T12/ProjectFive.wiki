@@ -466,7 +466,7 @@ Owner in user profile, owner clicks on my books 'library', owner clicks on filte
 |5|Upon clicking the button 'ok', system shows a list of books with status of each item. 
 |6|Owner can click on any item and systems directs to the item's page with description, borrower, and rate
 |Exceptions| 
-
+|-----|
 
 _**RETURNING:**_
 **US 07.01.01**
@@ -488,6 +488,7 @@ Owner in my books 'library' list, owner clicks on borrowed book, owner clicks on
 |2|Owner clicks on an item then clicks on 'Returned'.
 |3|The book becomes available and the bid rate is reseted. 
 |Exceptions| 
+|-----|
 
 _**OFFLINE BEHAVIOUR:**_
 **US 08.01.01**
