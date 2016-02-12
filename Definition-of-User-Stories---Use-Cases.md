@@ -386,13 +386,13 @@ Owner in user profile, owner clicks on my books 'library', owner clicks on filte
 |Case Name|AddBook|
 |----|--------------|
 |Participating Actors|Owner 
-|Goal|Add Book to list of owned Books|
-|Trigger|Owner Clicks on '+' button
-|Precondition|Owner inside User page and wants to add book|
-|Postcondition|On Success, book is added to user's list of owned books, and is available for bidding
+|Goal|Owner finds the information on a list of the books that he or she has lent out. |
+|Trigger|Owner clicks on 'library' button then clicks on 'filter-by'
+|Precondition|Owner inside User profile|
+|Postcondition|On Success, owner gets to see his or her books lent out status and information |
 |Basic Flow|  |
-|1|Owner is inside User Page
-|2|Owner clicks '+' to add book|
+|1|Owner is inside User Profile page
+|2|Owner clicks on 'Library' button|
 |3|System opens new page with entry spaces for Title and Description
 |4|Owner enters title and description|
 |5|Owner clicks 'add'
