@@ -132,6 +132,10 @@ In Main menu, click on 'Search', an owner or borrower can find items with displa
 |4|Owner is directed to the search results page depending on success of keyword|
 |5|If search returns results, redirected to list of books connected to keyword
 |6|If keyword entry unsuccessful, prompted with option to try something else|
+|Exceptions| 
+|3.0|Owner doesn't enter anything|
+|4.1|Owner clicks 'Search'
+|4.2|Error message telling owner to input keywords
 
 **USER PROFILE:**
 US 03.01.01
@@ -148,6 +152,7 @@ In User Profile page, it shows username and contact info.
 |1| User is on main page 
 |2| User clicks on 'User Profile' button|
 |3| System opens new page with more user information
+
 
 US 03.02.01
 In User Profile page, click on 'Edit' to edit contact information.
@@ -166,6 +171,11 @@ In User Profile page, click on 'Edit' to edit contact information.
 |4| User changes contact infomation (User not allow to change usernme|
 |5| User clicks 'Save'|
 |6| Profile is updated with the view of edited info|
+|Exceptions| 
+|4.0|Owner wants to modify username|
+|4.1|Owner clicks 'Edit'
+|4.2|No respond or error message|
+
 
 US 03.03.01
 In the List, each item has owner's user name besides and click on th user name to show owner's contact information.
