@@ -152,7 +152,8 @@ In User Profile page, it shows username and contact info.
 |1| User is on main page 
 |2| User clicks on 'User Profile' button|
 |3| System opens new page with more user information
-
+|Exceptions| 
+|-------|
 
 US 03.02.01
 In User Profile page, click on 'Edit' to edit contact information.
@@ -191,7 +192,8 @@ In the List, each item has owner's user name besides and click on th user name t
 |1| User is on the List page|
 |2| User clicks on the username along side with an item |
 |3| System changes the view to a picture of the item and owner's contact information below the picture|
-
+|Exceptions| 
+|-------|
 
 **SEARCHING:**
 US 04.01.01
@@ -217,10 +219,6 @@ US 04.02.01
 
 In list of all available items, user clicks the desired book to see it's description, along with availability and owner
 
-US 04.02.01
-
-In list of all available items, user clicks the desired book to see it's description, along with availability and owner
-
 |Name| Selecting an item|
 |----|--------------|
 |Participating Actors| User
@@ -232,7 +230,8 @@ In list of all available items, user clicks the desired book to see it's descrip
 |1| User finds a list of items on a page resulted from searching|
 |2| User clicks on an item to select the item|
 |3| System takes user to selected item page with item's information and status of green or yellow|
-
+|Exceptions| 
+|-------|
 
 
 **BIDDING:**
@@ -293,7 +292,8 @@ When borrower places bid, owner recieves a push notification saying that the boo
 |1|Owner views push notification on lock screen or while using phone
 |2|Owner clicks push notification to view bids|
 |3|Owner is brought to books description page, to view current list of bids made on their book
-
+|Exceptions| 
+|-------|
 
 US 05.04.01
 
@@ -317,7 +317,8 @@ Owner in my books 'library', owner selects book to view, book page is shown. If 
 |2|In user profile, owner clicks on 'My books'|
 |3|Owner clicks book
 |4|Owner is able to view particular book page and if bidded on, all the bidding activity|
-
+|Exceptions| 
+|-------|
 
 US 05.06.01
 
