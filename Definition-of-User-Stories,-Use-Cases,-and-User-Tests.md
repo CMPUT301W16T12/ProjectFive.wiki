@@ -211,7 +211,9 @@ In User Profile page, click on 'Edit' to edit contact information.
 
 **US 03.03.01**
 
->In the List, each item has owner's user name besides and click on th user name to show owner's contact information.
+>As a user, I want to, when a username is presented for a thing, retrieve and show its contact information.
+
+In the List, each item has owner's user name besides and click on th user name to show owner's contact information.
 
 |Case Name| Item listed with Username|
 |----|--------------|
@@ -232,7 +234,9 @@ _**SEARCHING:**_
 
 **US 04.01.01**
 
->In Search page, user inputs keywords to show a list of available items with either green or yellow status. 
+>As a borrower, I want to specify a set of keywords, and search for all things not currently borrowed whose description contains all the keywords.
+
+In Search page, user inputs keywords to show a list of available items with either green or yellow status. 
 
 |Name| Seach by Keywords|
 |----|--------------|
@@ -251,7 +255,9 @@ _**SEARCHING:**_
 
 **US 04.02.01**
 
-> In list of all available items, user clicks the desired book to see it's description, along with availability and owner
+>As a borrower, I want search results to show each thing not currently borrowed with its description, owner username, and status.
+ 
+In list of all available items, user clicks the desired book to see it's description, along with availability and owner
 
 |Name| Selecting an item|
 |----|--------------|
@@ -272,7 +278,9 @@ _**BIDDING:**_
 
 **US 05.01.01**
 
->In the thing's page, user clicks bid, and a pop-up appears to decide the monetary rate. after the rate is entered, the user clicks "bid" to bid on the item with the inputed rate.
+>As a borrower, I want to bid for an available thing, with a monetary rate (in dollars per hour).
+
+In the thing's page, user clicks bid, and a pop-up appears to decide the monetary rate. after the rate is entered, the user clicks "bid" to bid on the item with the inputed rate.
 
 |Case Name|AddBid|
 |----|--------------|
@@ -295,7 +303,9 @@ _**BIDDING:**_
 
 **US 05.02.01**
 
->Borrower in user profile, borrower clicks on 'my bids' button', borrower is shown list of stuff that they have bidded on
+>As a borrower, I want to view a list of things I have bidded on that are pending, each thing with its description, owner username, and my bid.
+
+Borrower in user profile, borrower clicks on 'my bids' button', borrower is shown list of stuff that they have bidded on
 
 |Case Name|ViewBids|
 |----|--------------|
@@ -314,7 +324,9 @@ _**BIDDING:**_
 
 **US 05.03.01**
 
->When borrower places bid, owner recieves a push notification saying that the book has a new bid placed on it. clicking the notification will send the owner to the book's page showing the bids on it.
+>As an owner, I want to be notified of a bid.
+
+When borrower places bid, owner recieves a push notification saying that the book has a new bid placed on it. clicking the notification will send the owner to the book's page showing the bids on it.
 
 |Case Name|ViewNewBId|
 |----|--------------|
@@ -332,13 +344,18 @@ _**BIDDING:**_
 
 **US 05.04.01**
 
->Owner in user profile, owner clicks on my books 'library', owner clicks on filter-by, owner gets a popup asking to choose any/all of 3 filters corresponding to the status, owner chooses 'Bidded' and 'ok', owner is shown list of only books that have a bidded status
+>As an owner, I want to be notified of a bid.
+
+Owner in user profile, owner clicks on my books 'library', owner clicks on filter-by, owner gets a popup asking to choose any/all of 3 filters corresponding to the status, owner chooses 'Bidded' and 'ok', owner is shown list of only books that have a bidded status
 
 >>> NEEDS CLARIFICATION
 
 **US 05.05.01**
 
->Owner in my books 'library', owner selects book to view, book page is shown. If book is bidded on, the book page shows the bids.
+>As an owner, I want to view the bids on one of my things.
+
+
+Owner in my books 'library', owner selects book to view, book page is shown. If book is bidded on, the book page shows the bids.
 
 |Case Name|ViewBook|
 |----|--------------|
@@ -357,7 +374,10 @@ _**BIDDING:**_
 
 **US 05.06.01**
 
->Owner in book page, owner selects bid, popup apears asking to accept or decline, owner chooses accept, book is set to borowed, all other bids auto decline, borrower recieves notification that bid has been accepted.
+>As an owner, I want to accept a bid on one of my things, setting its status to borrowed. (Any other bids are declined.)
+
+
+Owner in book page, owner selects bid, popup apears asking to accept or decline, owner chooses accept, book is set to borowed, all other bids auto decline, borrower recieves notification that bid has been accepted.
 
 |Case Name|AcceptBid|
 |----|--------------|
@@ -378,7 +398,9 @@ _**BIDDING:**_
 
 **US 05.07.01**
 
->Owner in book page, owner selects bid, popup apears asking to accept or decline, owner chooses decline, bid removed from bids list, borrower recieves notification saying that the bid was declined
+>As an owner, I want to decline a bid on one of my things.
+
+Owner in book page, owner selects bid, popup apears asking to accept or decline, owner chooses decline, bid removed from bids list, borrower recieves notification saying that the bid was declined
 
 |Case Name|DeclineBid|
 |----|--------------|
@@ -402,7 +424,9 @@ _**BIDDING:**_
 _**BORROWING:**_
 **US 06.01.01**
 
->Borrower in user page, borrower clicks on 'borrowed books', list with all currently borrowed books is shown,user clicks on book to see description, owner, and rate at which the book is borrowed
+>As a borrower, I want to view a list of things I am borrowing, each thing with its description and owner username.
+
+Borrower in user page, borrower clicks on 'borrowed books', list with all currently borrowed books is shown,user clicks on book to see description, owner, and rate at which the book is borrowed
 
 |Case Name|ViewBorrows|
 |----|--------------|
@@ -423,7 +447,9 @@ _**BORROWING:**_
 
 **US 06.02.01**
 
->Owner in user profile, owner clicks on my books 'library', owner clicks on filter-by, owner gets a popup asking to choose any/all of 3 filters corresponding to the status, owner chooses 'Borrowed' and 'ok', owner is shown list of only his books that have a borrowed status, owner clicks on book to see description, borrower, and rate.
+>As an owner, I want to view a list of my things being borrowed, each thing with its description and borrower username.
+
+Owner in user profile, owner clicks on my books 'library', owner clicks on filter-by, owner gets a popup asking to choose any/all of 3 filters corresponding to the status, owner chooses 'Borrowed' and 'ok', owner is shown list of only his books that have a borrowed status, owner clicks on book to see description, borrower, and rate.
 
 |Case Name|View Lent out Book's information|
 |----|--------------|
@@ -445,7 +471,10 @@ _**BORROWING:**_
 _**RETURNING:**_
 **US 07.01.01**
 
->Owner in my books 'library' list, owner clicks on borrowed book, owner clicks on returned, book is set to available and the bid rate is cleared.
+>As an owner, I want to set a borrowed thing to be available when it is returned.
+Offline behavior.
+
+Owner in my books 'library' list, owner clicks on borrowed book, owner clicks on returned, book is set to available and the bid rate is cleared.
 
 |Case Name|Reset Item Upon Return|
 |----|--------------|
@@ -463,7 +492,9 @@ _**RETURNING:**_
 _**OFFLINE BEHAVIOUR:**_
 **US 08.01.01**
 
->Owner in my books 'library' list, owner clicks on '+', entry page is shown with boxes to enter info, owner enters info and clicks 'add', message popup saying "user is offline, new books will be added when online", book is shown on list with pending status, when owner connects, book changes from pending to available.
+>As an owner, I want to define new things while offline, and push the additions once I get connectivity.
+
+Owner in my books 'library' list, owner clicks on '+', entry page is shown with boxes to enter info, owner enters info and clicks 'add', message popup saying "user is offline, new books will be added when online", book is shown on list with pending status, when owner connects, book changes from pending to available.
 
 |Case Name| Offline|
 |----|--------------|
