@@ -96,8 +96,42 @@ Inside the Item page, click on 'Edit' to make changes.
 US 01.05.01
 Inside the Item page, click on 'Delete' to make remove item from the List.
 
+|Case Name|DeleteBookEntry|
+|----|--------------|
+|Participating Actors|Owner 
+|Goal|Delete selected book description|
+|Trigger|Owner clicks on 'Delete' button on item description page
+|Precondition|Owner inside unique book description page|
+|Postcondition|On Success, Book entry will be removed and no longer in the 'My Books' list
+|Basic Flow|  |
+|1|Owner is on main page and clicks 'User Account'
+|2|Owner clicks 'My Books' to view books|
+|3|Owner is on 'My Books' and selects one book in the list
+|4|Owner is directed to the  selected book page|
+|5|Owner clicks 'Delete' button at the bottom of the page
+|6|Owner is directed back to 'My Books' page|
+|Exceptions
+|3.0|Owner has no books in list to select|
+|3.1|Owner clicks empty list
+|3.2|Owner clicks on empty list and is prompted to add book listing|
+
 US 02.01.01
 In Main menu, click on 'Search', an owner or borrower can find items with display of Status for each item. 
+
+|Case Name|SearchBookEntry|
+|----|--------------|
+|Participating Actors|Owner 
+|Goal|Arrive at search results page|
+|Trigger|Owner clicks 'Search'
+|Precondition|Owner on main menu|
+|Postcondition|Owner arrives at search page
+|Basic Flow|  |
+|1|Owner is on main page 
+|2|Owner clicks "Search"|
+|3|Owner is prompted to enter keyword for search results
+|4|Owner is directed to the search results page depending on success of keyword|
+|5|If search returns results, redirected to list of books connected to keyword
+|6|If keyword entry unsuccessful, prompted with option to try something else|
 
 **USER PROFILE:**
 US 03.01.01
@@ -173,11 +207,45 @@ In list of all available items, user clicks the desired book to see it's descrip
 **BIDDING:**
 US 05.01.01
 
-In the thing's page, user clicks bit, and a pop-up appears to decide the monetary rate. after the rate is entered, the user clicks "bid" to bid on the item with the inputed rate.
+In the thing's page, user clicks bid, and a pop-up appears to decide the monetary rate. after the rate is entered, the user clicks "bid" to bid on the item with the inputed rate.
+
+|Case Name|AddBid|
+|----|--------------|
+|Participating Actors|Borrower
+|Goal|Add bid to book|
+|Trigger|Owner clicks on 'Bid' button on item description page
+|Precondition|Owner inside unique book description page|
+|Postcondition|On Success, bid will be placed on book, and displayed on item description page
+|Basic Flow|  |
+|1|Borrower is on main page and clicks 'Search'
+|2|Borrower clicks on desired book|
+|3|Borrower clicks on 'Bid' at the bottom of the selected item description page
+|4|A window pops up to enter monetary bid|
+|5|Borrower clicks 'Bid' on popup window
+|6|Owner is directed back on book page with their bid added to list of bids on the book's description page|
+|Exceptions
+|5.0|Borrower bids 0, or less than the current highest bid|
+|5.1|Pop up warning tells the borrower what the minimum bid is acceptable
+
 
 US 05.02.01
 
-Borrower in user profile, borrower clicks on 'my bids' button', borrower is shown list of stuff that he/she bidded on
+Borrower in user profile, borrower clicks on 'my bids' button', borrower is shown list of stuff that they have bidded on
+
+|Case Name|AddBid|
+|----|--------------|
+|Participating Actors|Borrower
+|Goal|View Bids|
+|Trigger|Owner clicks on 'My Bids' button
+|Precondition|Owner inside user profile|
+|Postcondition|On Success, borrower shown list of made bids on books
+|Basic Flow|  |
+|1|Borrower is on main page and clicks 'User Profile'
+|2|In user profile, borrower clicks on 'My Bids'|
+|3|Borrower is brought to page with list of books they have bidded on
+|Exceptions
+|3.0|Borrower has made no bids, page prompts user to search books to find something to bid on|
+
 
 US 05.03.01
 
