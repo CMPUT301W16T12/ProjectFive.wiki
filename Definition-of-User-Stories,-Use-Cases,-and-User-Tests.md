@@ -348,7 +348,23 @@ When borrower places bid, owner recieves a push notification saying that the boo
 
 Owner in user profile, owner clicks on my books 'library', owner clicks on filter-by, owner gets a popup asking to choose any/all of 3 filters corresponding to the status, owner chooses 'Bidded' and 'ok', owner is shown list of only books that have a bidded status
 
->>> NEEDS CLARIFICATION
+|Case Name|View Bidded Book's information|
+|----|--------------|
+|Participating Actors|Owner 
+|Goal|Owner finds the information on a list of the books that he or she has received bids for. |
+|Trigger|Owner clicks on 'library' button then clicks on 'filter-by'
+|Precondition|Owner inside User profile|
+|Postcondition|On Success, owner gets to see his or her books' bids and information |
+|Basic Flow|  |
+|1|Owner is inside User Profile page
+|2|Owner clicks on 'Library' button|
+|3|System directs to filtering page with a pop up message for owner to choose the filtering criteria|
+|4|Owner can choose from the filter options of 'bidded', and 'ok'.|
+|5|Upon clicking the button 'ok', system shows a list of books that have received bids. 
+|6|Owner can click on any item and systems directs to the item's page with description and bids|
+|Exceptions| 
+|-----|
+
 
 **US 05.05.01**
 
@@ -469,10 +485,10 @@ Owner in user profile, owner clicks on my books 'library', owner clicks on filte
 |-----|
 
 _**RETURNING:**_
+
 **US 07.01.01**
 
 >As an owner, I want to set a borrowed thing to be available when it is returned.
-Offline behavior.
 
 Owner in my books 'library' list, owner clicks on borrowed book, owner clicks on returned, book is set to available and the bid rate is cleared.
 
@@ -496,7 +512,7 @@ _**OFFLINE BEHAVIOUR:**_
 >As an owner, I want to define new things while offline, and push the additions once I get connectivity.
 
 
-owner in my books 'library' list, owner clicks on '+', entry page is shown with boxes to enter info, owner clicks 'add', message popup saying "user is offline, new books will be added when online", book is shown on list with pending status, when owner connects, book changes from pending to available.
+Owner in my books 'library' list, owner clicks on '+', entry page is shown with boxes to enter info, owner clicks 'add', message popup saying "user is offline, new books will be added when online", book is shown on list with pending status, when owner connects, book changes from pending to available.
 
 
 |Case Name| Offline|
