@@ -476,7 +476,7 @@ Offline behavior.
 
 Owner in my books 'library' list, owner clicks on borrowed book, owner clicks on returned, book is set to available and the bid rate is cleared.
 
-|Case Name|Reset Item Upon Return|
+|Case Name|Returned Item |
 |----|--------------|
 |Participating Actors|Owner 
 |Goal|Owner reset the availability and bid rate of a returned book|
