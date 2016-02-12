@@ -1,12 +1,5 @@
-_**TODO: Add test cases and exceptions**_
-
-App begins with a page of login and registration buttons. (User must have an account in order to use the app)
-
-After user login, it will direct to main menu:
-
-Main menu has 3 options: Search, User Account, Borrowed.
-
 **THINGS:**
+
 US 01.01.01
 Inside User page, click on the '+' button opens to activity to input a book object with a Title and Description (possibly Genre, author, etc later).
 
@@ -389,6 +382,25 @@ Borrower in user page, borrower clicks on 'borrowed books', list with all curren
 US 06.02.01
 
 Owner in user profile, owner clicks on my books 'library', owner clicks on filter-by, owner gets a popup asking to choose any/all of 3 filters corresponding to the status, owner chooses 'Borrowed' and 'ok', owner is shown list of only his books that have a borrowed status, owner clicks on book to see description, borrower, and rate.
+
+|Case Name|AddBook|
+|----|--------------|
+|Participating Actors|Owner 
+|Goal|Add Book to list of owned Books|
+|Trigger|Owner Clicks on '+' button
+|Precondition|Owner inside User page and wants to add book|
+|Postcondition|On Success, book is added to user's list of owned books, and is available for bidding
+|Basic Flow|  |
+|1|Owner is inside User Page
+|2|Owner clicks '+' to add book|
+|3|System opens new page with entry spaces for Title and Description
+|4|Owner enters title and description|
+|5|Owner clicks 'add'
+|6|book is added to user's list of owned books, and is available for bidding|
+|Exceptions| 
+|4.0|Owner doesn't enter data|
+|4.1|Owner clicks 'add'
+|4.2|Error message telling owner the entry must fill title and description|
 
 **RETURNING:**
 US 07.01.01
