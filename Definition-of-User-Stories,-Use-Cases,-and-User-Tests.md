@@ -494,18 +494,21 @@ _**OFFLINE BEHAVIOUR:**_
 
 >As an owner, I want to define new things while offline, and push the additions once I get connectivity.
 
-Owner adds new thing when online for the thing is defined while offline
+Owner adds new thing online while it is defined and saved when offline
 
 |Case Name| Offline|
 |----|--------------|
 |Participating Actors|Owner 
-|Goal|Owner defines a new thing offline and adds it when online.
-|Trigger|Owner clicks 'Save'; owner clicks 'ADD' 
-|Precondition|Owner inside the 'ADD ITEM' page|
-|Postcondition|On Success, a new thing is added |
+|Goal|Owner defines a new thing offline for which is added once is online.
+|Trigger|Owner clicks 'ADD'; owner clicks 'SAVE' 
+|Precondition|Owner inside the 'ADD NEW BOOK' page|
+|Postcondition|On Success, a new book is added |
 |Basic Flow|  |
-|1|Owner is inside 'ADD ITEM'.
-|2|Owner define, input and save a new item.
-|3|
-|4|The system cleared an item's desciption and status
+|1|Owner is inside 'ADD NEW BOOK' page while offline.
+|2|Owner clicks on 'ADD'
+|3|System displays a page which allows the owner to input a book's information.
+|4|Owner clicks on 'SAVE'
+|5|The information is saved
+|6|System is Online.
+|6|The new item is added.
 |Exceptions| 
