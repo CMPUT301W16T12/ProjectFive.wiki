@@ -1,1 +1,1 @@
-For storing and searching data in our project, we plan to use [Elasticsearch](https://www.elastic.co/products/elasticsearch).
+For storing and searching data in our project, we plan to use [Elasticsearch](https://www.elastic.co/guide/index.html).
