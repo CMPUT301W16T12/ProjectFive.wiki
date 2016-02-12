@@ -173,7 +173,7 @@ In User Profile page, click on 'Edit' to edit contact information.
 |6| Profile is updated with the view of edited info|
 |Exceptions| 
 |4.0|Owner wants to modify username|
-|4.1|Owner clicks 'Edit'
+|4.1|Owner clicks on username trying to edit username|
 |4.2|No respond or error message|
 
 
@@ -183,14 +183,14 @@ In the List, each item has owner's user name besides and click on th user name t
 |Case Name| Item listed with Username|
 |----|--------------|
 |Participating Actors| User
-|Goal| Get more informaion about the owner of the listed items|
+|Goal| Get more information about the owner of the listed items|
 |Trigger| User clicks on the username besides the item on the list
 |Precondition| User is on a page with a List of items|
 |Postcondition| User has the owner's contact info from selected item
 |Basic Flow|  |
 |1| User is on the List page|
 |2| User clicks on the username along side with an item |
-|3| System changes the view to a picture of the item and ower's contact information below the picture|
+|3| System changes the view to a picture of the item and owner's contact information below the picture|
 
 
 **SEARCHING:**
@@ -209,6 +209,9 @@ In Search page, user inputs keywords to show a list of available items with eith
 |1| User is on Search page|
 |2| User types in keywords and clicks on 'Search' button|
 |3| System takes in inputed keywords and shows on a page with a list of avaliable items with green or yellow status besides each item|
+|Exceptions| 
+|2.0|Keyword results with no item|
+|2.1|Message showing 'zero item please search again'
 
 US 04.02.01
 
