@@ -39,7 +39,7 @@ Inside User page, click on 'My Books' button, it will show a list of books with 
 |4|Owner may view as they please|
 |Exceptions| 
 |3.0|There are no listed books|
-|3.1|Owner goes back to user page
+|3.1|System displays 'No books found'
 
 
 US 01.03.01
@@ -58,9 +58,7 @@ Inside the List, select an item and it will direct to an item page showing Statu
 |3|Owner is on 'My Books' and selects one book in the list
 |4|Owner is directed to the selected book page with a further description and status displayed|
 |Exceptions| 
-|3.0|Owner has no books in list to select|
-|3.1|Owner clicks empty list
-|3.2|Owner clicks on empty list and is prompted to add book listing|
+|-----|
 
 US 01.04.01
 Inside the Item page, click on 'Edit' to make changes.
