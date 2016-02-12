@@ -342,10 +342,46 @@ US 05.07.01
 
 Owner in book page, owner selects bid, popup apears asking to accept or decline, owner chooses decline, bid removed from bids list, borrower recieves notification saying that the bid was declined
 
+|Case Name|DeclineBid|
+|----|--------------|
+|Participating Actors|Owner
+|Goal|Decline a bid|
+|Trigger|Owner clicks bid
+|Precondition|Owner inside book page|
+|Postcondition|On Success, bid is removed from list, bidder is notified
+|Basic Flow|  |
+|1|Owner is on main page and clicks 'User Profile'
+|2|In user profile, owner clicks on 'My Books'|
+|3|Owner clicks on one book and is brought to page with all bidding progress
+|4|Owner clicks on bid|
+|5|Pop-up asks owner if they want to accept or decline, and chooses decline
+|6|Bid removed from list, bidder notified of declination|
+|Exceptions
+|3.0|no bids made, nothing to select|
+|6.0|declined bid was only bid made
+|6.1|bidding list now empty|
+
 **BORROWING:**
 US 06.01.01
 
 Borrower in user page, borrower clicks on 'borrowed books', list with all currently borrowed books is shown,user clicks on book to see description, owner, and rate at which the book is borrowed
+
+|Case Name|ViewBorrows|
+|----|--------------|
+|Participating Actors|Borrower
+|Goal|View books being borrowed|
+|Trigger|borrower clicks 'borrowed books'
+|Precondition|Owner inside user page|
+|Postcondition|On Success, user can see list of books they are currently borrowing
+|Basic Flow|  |
+|1|Borrower is on main page and clicks 'User Profile'
+|2|In user profile, borrower clicks on 'Borrowed Books'|
+|3|Borrower clicks on one book and is brought to page with all books being borrowed
+|4|Borrower clicks on one book|
+|5|Borrower can view the books description, owner and the rate at which they are borrowing the book
+|Exceptions
+|3.0|borrower is borrowing no books yet|
+|3.1|borrower is prompted to search for books to borrow
 
 US 06.02.01
 
