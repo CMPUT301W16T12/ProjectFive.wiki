@@ -206,7 +206,7 @@ In User Profile page, click on 'Edit' to edit contact information.
 |6| Profile is updated with the view of edited info|
 |Exceptions| 
 |4.0| Owner leaves info blank and clicks save
-|4.1| System 
+|4.1| System prompts owner to fill empty boxes
 
 
 US 03.03.01
