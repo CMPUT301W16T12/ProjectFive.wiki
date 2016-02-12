@@ -479,14 +479,14 @@ Owner in my books 'library' list, owner clicks on borrowed book, owner clicks on
 |Case Name|Returned Item |
 |----|--------------|
 |Participating Actors|Owner 
-|Goal|Owner reset the availability and bid rate of a returned book|
+|Goal|Owner cleared the status and bid rate of a returned book |
 |Trigger|Owner clicks on 'Returned' button
 |Precondition|Owner inside the 'Library' page|
-|Postcondition|On Success, owner cleared the book's status and bid rate. |
+|Postcondition|On Success, owner cleared a book's status and bid rate. |
 |Basic Flow|  |
 |1|Owner is inside Library page.
-|2|Owner clicks on an item then clicks on 'Reset'.
-|3| DO WE WANT CONFIRMATION ????
+|2|Owner clicks on an item then clicks on 'Returned'.
+|3|The book becomes available and the bid rate is reseted. 
 |Exceptions| 
 
 _**OFFLINE BEHAVIOUR:**_
@@ -494,12 +494,12 @@ _**OFFLINE BEHAVIOUR:**_
 
 >As an owner, I want to define new things while offline, and push the additions once I get connectivity.
 
-Owner adds new thing online while it is defined and saved when offline
+Owner creates a book that will sync to the database when Online.
 
 |Case Name| Offline|
 |----|--------------|
 |Participating Actors|Owner 
-|Goal|Owner defines a new thing offline for which is added once is online.
+|Goal|Owner defines a new book during offline, for which is added once is online.
 |Trigger|Owner clicks 'ADD'; owner clicks 'SAVE' 
 |Precondition|Owner inside the 'ADD NEW BOOK' page|
 |Postcondition|On Success, a new book is added |
@@ -512,3 +512,4 @@ Owner adds new thing online while it is defined and saved when offline
 |6|System is Online.
 |6|The new item is added.
 |Exceptions| 
+|----------|
