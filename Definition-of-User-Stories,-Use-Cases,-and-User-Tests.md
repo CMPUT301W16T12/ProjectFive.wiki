@@ -227,7 +227,7 @@ In the List, each item has owner's user name besides and click on th user name t
 |-------|
 
 
-**SEARCHING:**
+_**SEARCHING:**_
 US 04.01.01
 
 In Search page, user inputs keywords to show a list of available items with either green or yellow status. 
@@ -266,7 +266,7 @@ In list of all available items, user clicks the desired book to see it's descrip
 |-------|
 
 
-**BIDDING:**
+_**BIDDING:**_
 US 05.01.01
 
 In the thing's page, user clicks bid, and a pop-up appears to decide the monetary rate. after the rate is entered, the user clicks "bid" to bid on the item with the inputed rate.
@@ -396,7 +396,7 @@ Owner in book page, owner selects bid, popup apears asking to accept or decline,
 |6.0|declined bid was only bid made
 |6.1|bidding list now empty|
 
-**BORROWING:**
+_**BORROWING:**_
 US 06.01.01
 
 Borrower in user page, borrower clicks on 'borrowed books', list with all currently borrowed books is shown,user clicks on book to see description, owner, and rate at which the book is borrowed
@@ -439,7 +439,7 @@ Owner in user profile, owner clicks on my books 'library', owner clicks on filte
 |Exceptions| 
 
 
-**RETURNING:**
+_**RETURNING:**_
 US 07.01.01
 
 Owner in my books 'library' list, owner clicks on borrowed book, owner clicks on returned, book is set to available and the bid rate is cleared.
@@ -457,20 +457,24 @@ Owner in my books 'library' list, owner clicks on borrowed book, owner clicks on
 |3| DO WE WANT CONFIRMATION ????
 |Exceptions| 
 
-**OFFLINE BEHAVIOUR:**
+_**OFFLINE BEHAVIOUR:**_
 US 08.01.01
+
+Owner in my books 'library' list, owner clicks on '+', entry page is shown with boxes to enter info, owner enters info and clicks 'add', message popup saying "user is offline, new books will be added when online", book is shown on list with pending status, when owner connects, book changes from pending to available.
 
 Owner in my books 'library' list, owner clicks on '+', entry page is shown with boxes to enter info, owner enters info and clicks 'add', message popup saying "user is offline, new books will be added when online", book is shown on list with pending status, when owner connects, book changes from pending to available.
 
 |Case Name| Offline|
 |----|--------------|
 |Participating Actors|Owner 
-|Goal|Owner saves entry input offline and entry is added when it's onlinei
+|Goal|Owner saves entry input offline and entry will be added when it's online.
 |Trigger|Owner clicks '+'; owner clicks on 'ADD' 
 |Precondition|Owner inside the 'Library' page|
-|Postcondition|On Success, owner created  book's status and bid rate. |
+|Postcondition|On Success, owner creates a book's status and bid rate during offline and 
+		system saves it once it's online. |
 |Basic Flow|  |
 |1|Owner is inside Library page.
-|2|Owner clicks on an item then clicks on 'Reset'.
+|2|Owner clicks on an item and then clicks on 'Reset'.
 |3| DO WE WANT CONFIRMATION ????
+|4|The system cleared an item's desciption and status
 |Exceptions| 
