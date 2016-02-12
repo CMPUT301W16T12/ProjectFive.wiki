@@ -494,19 +494,18 @@ _**OFFLINE BEHAVIOUR:**_
 
 >As an owner, I want to define new things while offline, and push the additions once I get connectivity.
 
-Owner in my books 'library' list, owner clicks on '+', entry page is shown with boxes to enter info, owner enters info and clicks 'add', message popup saying "user is offline, new books will be added when online", book is shown on list with pending status, when owner connects, book changes from pending to available.
+Owner adds new thing when online for the thing is defined while offline
 
 |Case Name| Offline|
 |----|--------------|
 |Participating Actors|Owner 
-|Goal|Owner saves entry input offline and entry will be added when it's online.
-|Trigger|Owner clicks '+'; owner clicks on 'ADD' 
-|Precondition|Owner inside the 'Library' page|
-|Postcondition|On Success, owner creates a book's status and bid rate during offline and 
-		system saves it once it's online. |
+|Goal|Owner defines a new thing offline and adds it when online.
+|Trigger|Owner clicks 'Save'; owner clicks 'ADD' 
+|Precondition|Owner inside the 'ADD ITEM' page|
+|Postcondition|On Success, a new thing is added |
 |Basic Flow|  |
-|1|Owner is inside Library page.
-|2|Owner clicks on an item and then clicks on 'Reset'.
-|3| DO WE WANT CONFIRMATION ????
+|1|Owner is inside 'ADD ITEM'.
+|2|Owner define, input and save a new item.
+|3|
 |4|The system cleared an item's desciption and status
 |Exceptions| 
