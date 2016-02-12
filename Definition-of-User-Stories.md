@@ -317,10 +317,26 @@ Owner in my books 'library', owner selects book to view, book page is shown. If 
 |4|Owner is able to view particular book page and if bidded on, all the bidding activity|
 
 
-
 US 05.06.01
 
 Owner in book page, owner selects bid, popup apears asking to accept or decline, owner chooses accept, book is set to borowed, all other bids auto decline, borrower recieves notification that bid has been accepted.
+
+|Case Name|AcceptBid|
+|----|--------------|
+|Participating Actors|Owner
+|Goal|Accept a bid|
+|Trigger|Owner selects bid
+|Precondition|Owner inside book page|
+|Postcondition|On Success, book is marked as borrowed, and borrower is notified
+|Basic Flow|  |
+|1|Owner is on main page and clicks 'User Profile'
+|2|In user profile, owner clicks on 'My Books'|
+|3|Owner clicks on one book and is brought to page with all bidding progress
+|4|Owner clicks on bid|
+|5|Pop-up asks owner if they want to accept or decline, and chooses accept
+|6|Book is marked as borrowed and all other bids notify the bidder they have been declined, borrower receives notification that bid was accepted|
+|Exceptions
+|3.0|no bids made, nothing to select|
 
 US 05.07.01
 
