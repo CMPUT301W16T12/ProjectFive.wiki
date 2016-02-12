@@ -381,31 +381,55 @@ US 06.02.01
 
 Owner in user profile, owner clicks on my books 'library', owner clicks on filter-by, owner gets a popup asking to choose any/all of 3 filters corresponding to the status, owner chooses 'Borrowed' and 'ok', owner is shown list of only his books that have a borrowed status, owner clicks on book to see description, borrower, and rate.
 
-|Case Name|AddBook|
+|Case Name|View Lent out Book's information|
 |----|--------------|
 |Participating Actors|Owner 
 |Goal|Owner finds the information on a list of the books that he or she has lent out. |
 |Trigger|Owner clicks on 'library' button then clicks on 'filter-by'
 |Precondition|Owner inside User profile|
-|Postcondition|On Success, owner gets to see his or her books lent out status and information |
+|Postcondition|On Success, owner gets to see his or her books' lent out status and information |
 |Basic Flow|  |
 |1|Owner is inside User Profile page
 |2|Owner clicks on 'Library' button|
-|3|System opens new page with entry spaces for Title and Description
-|4|Owner enters title and description|
-|5|Owner clicks 'add'
-|6|book is added to user's list of owned books, and is available for bidding|
+|3|System directs to filtering page with a pop up message for owner to choose the filtering criteria|
+|4|Owner can choose from the filter options of 'status', 'borrowed', and 'ok'.|
+|5|Upon clicking the button 'ok', system shows a list of books with status of each item. 
+|6|Owner can click on any item and systems directs to the item's page with description, borrower, and rate
 |Exceptions| 
-|4.0|Owner doesn't enter data|
-|4.1|Owner clicks 'add'
-|4.2|Error message telling owner the entry must fill title and description|
+
 
 **RETURNING:**
 US 07.01.01
 
 Owner in my books 'library' list, owner clicks on borrowed book, owner clicks on returned, book is set to available and the bid rate is cleared.
 
+|Case Name|Reset Item Upon Return|
+|----|--------------|
+|Participating Actors|Owner 
+|Goal|Owner reset the availability and bid rate of a returned book|
+|Trigger|Owner clicks on 'Returned' button
+|Precondition|Owner inside the 'Library' page|
+|Postcondition|On Success, owner cleared the book's status and bid rate. |
+|Basic Flow|  |
+|1|Owner is inside Library page.
+|2|Owner clicks on an item then clicks on 'Reset'.
+|3| DO WE WANT CONFIRMATION ????
+|Exceptions| 
+
 **OFFLINE BEHAVIOUR:**
 US 08.01.01
 
 Owner in my books 'library' list, owner clicks on '+', entry page is shown with boxes to enter info, owner enters info and clicks 'add', message popup saying "user is offline, new books will be added when online", book is shown on list with pending status, when owner connects, book changes from pending to available.
+
+|Case Name| Offline|
+|----|--------------|
+|Participating Actors|Owner 
+|Goal|Owner saves entry input offline and entry is added when it's onlinei
+|Trigger|Owner clicks '+'; owner clicks on 'ADD' 
+|Precondition|Owner inside the 'Library' page|
+|Postcondition|On Success, owner created  book's status and bid rate. |
+|Basic Flow|  |
+|1|Owner is inside Library page.
+|2|Owner clicks on an item then clicks on 'Reset'.
+|3| DO WE WANT CONFIRMATION ????
+|Exceptions| 
