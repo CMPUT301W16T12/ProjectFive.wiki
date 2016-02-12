@@ -217,6 +217,10 @@ US 04.02.01
 
 In list of all available items, user clicks the desired book to see it's description, along with availability and owner
 
+US 04.02.01
+
+In list of all available items, user clicks the desired book to see it's description, along with availability and owner
+
 |Name| Selecting an item|
 |----|--------------|
 |Participating Actors| User
@@ -227,10 +231,8 @@ In list of all available items, user clicks the desired book to see it's descrip
 |Basic Flow|  
 |1| User finds a list of items on a page resulted from searching|
 |2| User clicks on an item to select the item|
-|3| System takes user to in inputed keywords and shows on a page with a list of avaliable items with green or yellow status besides each item|
-|Exceptions| 
-|2.0|Keyword results with no item|
-|2.1|Message showing 'zero item please search again'
+|3| System takes user to selected item page with item's information and status of green or yellow|
+
 
 
 **BIDDING:**
