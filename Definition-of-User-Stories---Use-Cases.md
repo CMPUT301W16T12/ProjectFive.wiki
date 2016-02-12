@@ -1,9 +1,12 @@
-**THINGS:**
+_**THINGS:**_
 
-US 01.01.01
+**US 01.01.01**
+
+> As an owner, I want to add a thing in my things, each denoted with a clear, suitable description.
+
 Inside User page, click on the '+' button opens to activity to input a book object with a Title and Description (possibly Genre, author, etc).
 
-|Case Name|AddBook|
+|Case Name|Add Book|
 |----|--------------|
 |Participating Actors|Owner 
 |Goal|Add Book to list of owned Books|
@@ -22,10 +25,19 @@ Inside User page, click on the '+' button opens to activity to input a book obje
 |4.1|Owner clicks 'add'
 |4.2|Error message telling owner the entry must fill title and description|
 
-US 01.02.01
+User Tests:
+
+* Try to add a new book with no name or description : System should notify that the fields are empty.
+
+* Click '+' , then cancel entry : System should return to user page without changing anything.
+
+**US 01.02.01**
+
+> As an owner, I want to view a list of all my things, and their descriptions and statuses.
+
 Inside User page, click on 'My Books' button, it will show a list of books with Title, Status (by color: green, yellow, red) and a description.
 
-|Case Name|ViewBooks|
+|Case Name|View Books|
 |----|--------------|
 |Participating Actors|Owner 
 |Goal|Show list of owner's items with status and description|
@@ -41,11 +53,18 @@ Inside User page, click on 'My Books' button, it will show a list of books with 
 |3.0|There are no listed books|
 |3.1|System displays 'No books found'
 
+User Tests:
 
-US 01.03.01
+* try to view the my books list when the owner owns no books : System should display an empty list with a background suggesting to add some books.
+
+
+**US 01.03.01**
+
+> As an owner, I want to view one of my things, its description and status.
+
 Inside the List, select an item and it will direct to an item page showing Status and  Description (possibly with a list of bidding record)
 
-|Case Name|ViewBookDescription|
+|Case Name|View Book Description|
 |----|--------------|
 |Participating Actors|Owner 
 |Goal|Show selected book description and status on separate page|
@@ -58,12 +77,15 @@ Inside the List, select an item and it will direct to an item page showing Statu
 |3|Owner is on 'My Books' and selects one book in the list
 |4|Owner is directed to the selected book page with a further description and status displayed|
 |Exceptions| 
-|-----|
+|-------|
 
-US 01.04.01
+**US 01.04.01**
+
+> As an owner, I want to edit a thing in my things.
+
 Inside the Item page, click on 'Edit' to make changes.
 
-|Case Name|EditBookDescription|
+|Case Name|Edit Book Description|
 |----|--------------|
 |Participating Actors|Owner 
 |Goal|Edit selected book description on separate page|
@@ -77,17 +99,23 @@ Inside the Item page, click on 'Edit' to make changes.
 |4|Owner is directed to the  selected book page|
 |5|Owner clicks 'Edit' button at the bottom of the page
 |6|Owner is directed to editable description page where they can edit and change book information|
-|Exceptions
-|3.0|Owner has no books in list to select|
-|3.1|Owner clicks empty list
-|3.2|Owner clicks on empty list and is prompted to add book listing|
-|6.0|Owner deletes one field of information to leave it blank
-|6.1|Owner attempts to save edit with empty field but is prompted to fill|
+|Exceptions|
+|6.0|Owner deletes one field of information to leave it blank and clicks save
+|6.1|Owner is prompted to fill the empty boxes|
 
-US 01.05.01
+User Tests:
+
+* click edit, erase all data from the textboxes, press save : System should System should notify that the fields are empty, and suggest if the user wants to delete the entry.
+
+* click edit, cancel editing : System should discard all changes to the textboxes, and return to the list.
+
+**US 01.05.01**
+
+> As an owner, I want to delete a thing in my things
+
 Inside the Item page, click on 'Delete' to make remove item from the List.
 
-|Case Name|DeleteBookEntry|
+|Case Name|Delete Book Entry|
 |----|--------------|
 |Participating Actors|Owner 
 |Goal|Delete selected book description|
@@ -100,36 +128,46 @@ Inside the Item page, click on 'Delete' to make remove item from the List.
 |3|Owner is on 'My Books' and selects one book in the list
 |4|Owner is directed to the  selected book page|
 |5|Owner clicks 'Delete' button at the bottom of the page
-|6|Owner is directed back to 'My Books' page|
-|Exceptions
-|3.0|Owner has no books in list to select|
-|3.1|Owner clicks empty list
-|3.2|Owner clicks on empty list and is prompted to add book listing|
+|6|Owner is prompted with an "Are you sure?" message with yes and no options.|
+|7|Owner clicks 'yes'
+|6|Owner is directed back to 'My Books' page, with the chosen book deleted|
+|Exceptions|
+|-----||
 
-US 02.01.01
-In Main menu, click on 'Search', an owner or borrower can find items with display of Status for each item. 
+User Tests: 
 
-|Case Name|SearchBookEntry|
+* click delete, click 'no' in "are you sure?" popup : System should return to book view without deleting.
+
+_**Status**_
+
+**US 02.01.01**
+
+> As an owner or borrower, I want a thing to have a status of one of: available, bidded, or borrowed.
+
+In any list of books, a book list item would show a colored circle indicating the status: Green = available, Yellow = Bidded, Red = borrowed. 
+
+|Case Name|View Status|
 |----|--------------|
-|Participating Actors|Owner 
-|Goal|Arrive at search results page|
-|Trigger|Owner clicks 'Search'
-|Precondition|Owner on main menu|
-|Postcondition|Owner arrives at search page
+|Participating Actors|Any user 
+|Goal|Know status of a book|
+|Trigger|The availability is set according to the biddings and the owner
+|Precondition|User in any list of books|
+|Postcondition|User knows availability of the book
 |Basic Flow|  |
-|1|Owner is on main page 
-|2|Owner clicks "Search"|
-|3|Owner is prompted to enter keyword for search results
-|4|Owner is directed to the search results page depending on success of keyword|
-|5|If search returns results, redirected to list of books connected to keyword
-|6|If keyword entry unsuccessful, prompted with option to try something else|
+|1|User is in any list of books
+|2|User finds wanted book|
+|3|User sees colored circle indicator
+|4|User refers to legend at top of page|
+|5|User knows Availability
 |Exceptions| 
-|3.0|Owner doesn't enter anything|
-|4.1|Owner clicks 'Search'
-|4.2|Error message telling owner to input keywords
+|-----||
 
-**USER PROFILE:**
-US 03.01.01
+_**USER PROFILE:**_
+
+**US 03.01.01**
+
+> As a user, I want a profile with a unique username and my contact information.
+
 In User Profile page, it shows username and contact info. 
 
 |Case Name| User Contact Information|
@@ -146,7 +184,10 @@ In User Profile page, it shows username and contact info.
 |Exceptions| 
 |-------|
 
-US 03.02.01
+**US 03.02.01**
+
+> As a user, I want to edit the contact information in my profile.
+
 In User Profile page, click on 'Edit' to edit contact information.
 
 |Case Name| Edit User Profile |
@@ -160,13 +201,12 @@ In User Profile page, click on 'Edit' to edit contact information.
 |1| User is one Profile page|
 |2| User clicks on 'Edit' button|
 |3| System changes the page to Editing view|
-|4| User changes contact infomation (User not allow to change usernme|
+|4| User changes contact infomation |
 |5| User clicks 'Save'|
 |6| Profile is updated with the view of edited info|
 |Exceptions| 
-|4.0|Owner wants to modify username|
-|4.1|Owner clicks on username trying to edit username|
-|4.2|No respond or error message|
+|4.0| Owner leaves info blank and clicks save
+|4.1| System 
 
 
 US 03.03.01
@@ -185,6 +225,7 @@ In the List, each item has owner's user name besides and click on th user name t
 |3| System changes the view to a picture of the item and owner's contact information below the picture|
 |Exceptions| 
 |-------|
+
 
 **SEARCHING:**
 US 04.01.01
