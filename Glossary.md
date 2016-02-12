@@ -2,6 +2,8 @@
 
 **Lender:** A user who has one or more things and is willing to lend them out via the app.
 
+**Owner:** A user who owns things. Also typically a lender.
+
 **Borrower:** A user who wants to borrow a thing from a lender via the app. A borrower must be signed in to borrow.
 
 **Borrowing:** The act of a borrower obtaining a book temporarily at an agreed upon rate. 
