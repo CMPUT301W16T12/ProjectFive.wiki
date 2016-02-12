@@ -1,7 +1,7 @@
 **THINGS:**
 
 US 01.01.01
-Inside User page, click on the '+' button opens to activity to input a book object with a Title and Description (possibly Genre, author, etc later).
+Inside User page, click on the '+' button opens to activity to input a book object with a Title and Description (possibly Genre, author, etc).
 
 |Case Name|AddBook|
 |----|--------------|
