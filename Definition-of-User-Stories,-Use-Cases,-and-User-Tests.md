@@ -208,6 +208,12 @@ In User Profile page, click on 'Edit' to edit contact information.
 |4.0| Owner leaves info blank and clicks save
 |4.1| System prompts owner to fill empty boxes
 
+User Tests:
+
+* click edit, erase all data from the textboxes, press save : System should System should notify that the fields are empty, and suggest that is not allowed.
+
+* click edit, cancel editing : System should discard all changes to the textboxes, and return to the User profile.
+
 
 **US 03.03.01**
 
@@ -252,6 +258,12 @@ In Search page, user inputs keywords to show a list of available items with eith
 |Exceptions| 
 |2.0|Keyword results with no item|
 |2.1|Message showing 'zero item please search again'
+
+User Tests:
+
+* click search with no input : System should display "no results found" background with the search bar still on top.
+* search for keywords that are known to not exist in the system : System should display "no results found" background with search bar still on top.
+
 
 **US 04.02.01**
 
@@ -300,6 +312,11 @@ In the thing's page, user clicks bid, and a pop-up appears to decide the monetar
 |5.0|Borrower bids 0, or less than the current highest bid|
 |5.1|Pop up warning tells the borrower what the minimum bid is acceptable|
 
+User Tests:
+
+* click bid with no rate in the textbox : System should notify that the field is empty.
+* click bid , then cancel entry with or without input : System should return to book page without processing the bid.
+
 
 **US 05.02.01**
 
@@ -319,14 +336,17 @@ Borrower in user profile, borrower clicks on 'my bids' button', borrower is show
 |2|In user profile, borrower clicks on 'My Bids'|
 |3|Borrower is brought to page with list of books they have bidded on
 |Exceptions
-|3.0|Borrower has made no bids, page prompts user to search books to find something to bid on|
+|3.0|Borrower has made no bids, page shows "no Results found"|
 
+User Tests:
+
+* user has not bid on anything, clicks my bids : System should display "no results found" background.
 
 **US 05.03.01**
 
 >As an owner, I want to be notified of a bid.
 
-When borrower places bid, owner recieves a push notification saying that the book has a new bid placed on it. clicking the notification will send the owner to the book's page showing the bids on it.
+When borrower places bid, owner receives a push notification saying that the book has a new bid placed on it. clicking the notification will send the owner to the book's page showing the bids on it.
 
 |Case Name|View New Bid|
 |----|--------------|
@@ -365,6 +385,9 @@ Owner in user profile, owner clicks on my books 'library', owner clicks on filte
 |Exceptions| 
 |-----|
 
+User Tests:
+
+* user has no bids on any of their books, filters by bidded : System should display "no results found" background.
 
 **US 05.05.01**
 
@@ -388,12 +411,16 @@ Owner in my books 'library', owner selects book to view, book page is shown. If 
 |Exceptions| 
 |-------|
 
+User Tests:
+
+* user opens a book with no bids on it: system shows book is available
+
 **US 05.06.01**
 
 >As an owner, I want to accept a bid on one of my things, setting its status to borrowed. (Any other bids are declined.)
 
 
-Owner in book page, owner selects bid, popup apears asking to accept or decline, owner chooses accept, book is set to borowed, all other bids auto decline, borrower recieves notification that bid has been accepted.
+Owner in book page, owner selects bid, popup appears asking to accept or decline, owner chooses accept, book is set to borrowed, all other bids auto decline, borrower receives notification that bid has been accepted.
 
 |Case Name|Accept Bid|
 |----|--------------|
@@ -408,7 +435,7 @@ Owner in book page, owner selects bid, popup apears asking to accept or decline,
 |3|Owner clicks on one book and is brought to page with all bidding progress
 |4|Owner clicks on bid|
 |5|Pop-up asks owner if they want to accept or decline, and chooses accept
-|6|Book is marked as borrowed and all other bids notify the bidder they have been declined, borrower receives notification that bid was accepted|
+|6|Book is marked as borrowed and borrower receives notification that bid was accepted|
 |Exceptions
 |3.0|no bids made, nothing to select|
 
@@ -416,7 +443,7 @@ Owner in book page, owner selects bid, popup apears asking to accept or decline,
 
 >As an owner, I want to decline a bid on one of my things.
 
-Owner in book page, owner selects bid, popup apears asking to accept or decline, owner chooses decline, bid removed from bids list, borrower receives notification saying that the bid was declined
+Owner in book page, owner selects bid, popup appears asking to accept or decline, owner chooses decline, bid removed from bids list, borrower receives notification saying that the bid was declined
 
 |Case Name|Decline Bid|
 |----|--------------|
@@ -431,11 +458,11 @@ Owner in book page, owner selects bid, popup apears asking to accept or decline,
 |3|Owner clicks on one book and is brought to page with all bidding progress
 |4|Owner clicks on bid|
 |5|Pop-up asks owner if they want to accept or decline, and chooses decline
-|6|Bid removed from list, bidder notified of declination|
+|6|Bid removed from list|
 |Exceptions
 |3.0|no bids made, nothing to select|
 |6.0|declined bid was only bid made
-|6.1|bidding list now empty|
+|6.1|book now set to available|
 
 _**BORROWING:**_
 **US 06.01.01**
@@ -459,7 +486,11 @@ Borrower in user page, borrower clicks on 'borrowed books', list with all curren
 |5|Borrower can view the books description, owner and the rate at which they are borrowing the book
 |Exceptions
 |3.0|borrower is borrowing no books yet|
-|3.1|borrower is prompted to search for books to borrow
+|3.1|system shown no books
+
+User Tests:
+
+* user has not borrowed anything, clicks borrowed books : System should display "no results found" background.
 
 **US 06.02.01**
 
@@ -484,6 +515,10 @@ Owner in user profile, owner clicks on my books 'library', owner clicks on filte
 |Exceptions| 
 |-----|
 
+User Tests:
+
+* user has no books being borrowed, filters his book list by borrowed: System should display "no results found" background.
+
 _**RETURNING:**_
 
 **US 07.01.01**
@@ -506,14 +541,12 @@ Owner in my books 'library' list, owner clicks on borrowed book, owner clicks on
 |Exceptions| 
 |-----|
 
-_**OFFLINE BEHAVIOUR:**_
+_**OFFLINE BEHAVIOR:**_
 **US 08.01.01**
 
 >As an owner, I want to define new things while offline, and push the additions once I get connectivity.
 
-
 Owner in my books 'library' list, owner clicks on '+', entry page is shown with boxes to enter info, owner clicks 'add', message popup saying "user is offline, new books will be added when online", book is shown on list with pending status, when owner connects, book changes from pending to available.
-
 
 |Case Name| Offline Adding|
 |----|--------------|
@@ -532,3 +565,7 @@ Owner in my books 'library' list, owner clicks on '+', entry page is shown with 
 |6|The new item is added.
 |Exceptions| 
 |----------|
+
+User Testing:
+
+* User tries adding book while online: book is added according to US 01.01.01
