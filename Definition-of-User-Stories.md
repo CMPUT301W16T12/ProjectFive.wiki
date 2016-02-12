@@ -217,6 +217,22 @@ US 04.02.01
 
 In list of all available items, user clicks the desired book to see it's description, along with availability and owner
 
+|Name| Selecting an item|
+|----|--------------|
+|Participating Actors| User
+|Goal| User select an available item to see the status and info |
+|Trigger| User clicks on the item|
+|Precondition| User on a searched page with a list of available items |
+|Postcondition| On Success, user finds the chosen item's status and info.
+|Basic Flow|  
+|1| User finds a list of items on a page resulted from searching|
+|2| User clicks on an item to select the item|
+|3| System takes user to in inputed keywords and shows on a page with a list of avaliable items with green or yellow status besides each item|
+|Exceptions| 
+|2.0|Keyword results with no item|
+|2.1|Message showing 'zero item please search again'
+
+
 **BIDDING:**
 US 05.01.01
 
