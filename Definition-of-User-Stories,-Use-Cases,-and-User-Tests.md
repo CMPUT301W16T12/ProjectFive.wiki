@@ -282,7 +282,7 @@ _**BIDDING:**_
 
 In the thing's page, user clicks bid, and a pop-up appears to decide the monetary rate. after the rate is entered, the user clicks "bid" to bid on the item with the inputed rate.
 
-|Case Name|AddBid|
+|Case Name|Add Bid|
 |----|--------------|
 |Participating Actors|Borrower
 |Goal|Add bid to book|
@@ -307,7 +307,7 @@ In the thing's page, user clicks bid, and a pop-up appears to decide the monetar
 
 Borrower in user profile, borrower clicks on 'my bids' button', borrower is shown list of stuff that they have bidded on
 
-|Case Name|ViewBids|
+|Case Name|View Bids|
 |----|--------------|
 |Participating Actors|Borrower
 |Goal|View Bids|
@@ -328,7 +328,7 @@ Borrower in user profile, borrower clicks on 'my bids' button', borrower is show
 
 When borrower places bid, owner recieves a push notification saying that the book has a new bid placed on it. clicking the notification will send the owner to the book's page showing the bids on it.
 
-|Case Name|ViewNewBId|
+|Case Name|View New Bid|
 |----|--------------|
 |Participating Actors|Owner
 |Goal|View New Bid|
@@ -344,7 +344,7 @@ When borrower places bid, owner recieves a push notification saying that the boo
 
 **US 05.04.01**
 
->As an owner, I want to be notified of a bid.
+>As an owner, I want to view a list of my things with bids.
 
 Owner in user profile, owner clicks on my books 'library', owner clicks on filter-by, owner gets a popup asking to choose any/all of 3 filters corresponding to the status, owner chooses 'Bidded' and 'ok', owner is shown list of only books that have a bidded status
 
@@ -373,7 +373,7 @@ Owner in user profile, owner clicks on my books 'library', owner clicks on filte
 
 Owner in my books 'library', owner selects book to view, book page is shown. If book is bidded on, the book page shows the bids.
 
-|Case Name|ViewBook|
+|Case Name|View Book|
 |----|--------------|
 |Participating Actors|Owner
 |Goal|View Book|
@@ -395,7 +395,7 @@ Owner in my books 'library', owner selects book to view, book page is shown. If 
 
 Owner in book page, owner selects bid, popup apears asking to accept or decline, owner chooses accept, book is set to borowed, all other bids auto decline, borrower recieves notification that bid has been accepted.
 
-|Case Name|AcceptBid|
+|Case Name|Accept Bid|
 |----|--------------|
 |Participating Actors|Owner
 |Goal|Accept a bid|
@@ -416,9 +416,9 @@ Owner in book page, owner selects bid, popup apears asking to accept or decline,
 
 >As an owner, I want to decline a bid on one of my things.
 
-Owner in book page, owner selects bid, popup apears asking to accept or decline, owner chooses decline, bid removed from bids list, borrower recieves notification saying that the bid was declined
+Owner in book page, owner selects bid, popup apears asking to accept or decline, owner chooses decline, bid removed from bids list, borrower receives notification saying that the bid was declined
 
-|Case Name|DeclineBid|
+|Case Name|Decline Bid|
 |----|--------------|
 |Participating Actors|Owner
 |Goal|Decline a bid|
@@ -444,7 +444,7 @@ _**BORROWING:**_
 
 Borrower in user page, borrower clicks on 'borrowed books', list with all currently borrowed books is shown,user clicks on book to see description, owner, and rate at which the book is borrowed
 
-|Case Name|ViewBorrows|
+|Case Name|View Borrowed Books|
 |----|--------------|
 |Participating Actors|Borrower
 |Goal|View books being borrowed|
@@ -515,7 +515,7 @@ _**OFFLINE BEHAVIOUR:**_
 Owner in my books 'library' list, owner clicks on '+', entry page is shown with boxes to enter info, owner clicks 'add', message popup saying "user is offline, new books will be added when online", book is shown on list with pending status, when owner connects, book changes from pending to available.
 
 
-|Case Name| Offline|
+|Case Name| Offline Adding|
 |----|--------------|
 |Participating Actors|Owner 
 |Goal|Owner defines a new book during offline, for which is added once is online.
