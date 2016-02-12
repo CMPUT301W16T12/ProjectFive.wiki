@@ -232,7 +232,7 @@ US 05.02.01
 
 Borrower in user profile, borrower clicks on 'my bids' button', borrower is shown list of stuff that they have bidded on
 
-|Case Name|AddBid|
+|Case Name|ViewBids|
 |----|--------------|
 |Participating Actors|Borrower
 |Goal|View Bids|
@@ -251,13 +251,43 @@ US 05.03.01
 
 When borrower places bid, owner recieves a push notification saying that the book has a new bid placed on it. clicking the notification will send the owner to the book's page showing the bids on it.
 
+|Case Name|ViewNewBId|
+|----|--------------|
+|Participating Actors|Owner
+|Goal|View New Bid|
+|Trigger|Owner clicks on new bid push notification
+|Precondition|Borrower makes bid|
+|Postcondition|New bids are viewed
+|Basic Flow|  |
+|1|Owner views push notification on lock screen or while using phone
+|2|Owner clicks push notification to view bids|
+|3|Owner is brought to books description page, to view current list of bids made on their book
+
+
 US 05.04.01
 
-Owner in user profile, owner clicks on my books 'library', owner clicks on filter-by, owner gets a popup asking to choose any/all of 3 filters corresponding to the status, owner chooses 'Bidded' and 'ok', owner is shown list of only his books that have a bidded status
+Owner in user profile, owner clicks on my books 'library', owner clicks on filter-by, owner gets a popup asking to choose any/all of 3 filters corresponding to the status, owner chooses 'Bidded' and 'ok', owner is shown list of only books that have a bidded status
+
+>>> NEEDS CLARIFICATION
 
 US 05.05.01
 
 Owner in my books 'library', owner selects book to view, book page is shown. If book is bidded on, the book page shows the bids.
+
+|Case Name|ViewBook|
+|----|--------------|
+|Participating Actors|Owner
+|Goal|View Book|
+|Trigger|Owner clicks on particular book to view 
+|Precondition|Owner on list of 'my books'|
+|Postcondition|On Success, owner shown description of book and bidding activity
+|Basic Flow|  |
+|1|Owner is on main page and clicks 'User Profile'
+|2|In user profile, owner clicks on 'My books'|
+|3|Owner clicks book
+|4|Owner is able to view particular book page and if bidded on, all the bidding activity|
+
+
 
 US 05.06.01
 
