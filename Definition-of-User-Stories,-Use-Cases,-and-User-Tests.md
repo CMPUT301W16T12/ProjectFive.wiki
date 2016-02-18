@@ -238,23 +238,25 @@ In the List, each item has owner's user name besides and click on th user name t
 
 _**SEARCHING:**_
 
-**US 04.01.01**
+**US 04.01.01 & US 04.02.01**
 
->As a borrower, I want to specify a set of keywords, and search for all things not currently borrowed whose description contains all the keywords.
+>As a borrower, I want to specify a set of keywords, and search for all things not currently borrowed  with its description, owner username, and status.
 
-In Search page, user inputs keywords to show a list of available items with either green or yellow status. 
+In Search page, user inputs keywords to show a list of available items with either green or yellow status. In list of all available items, user clicks the desired book to see it's description, along with availability and owner
 
 |Name| Seach by Keywords|
 |----|--------------|
 |Participating Actors| User
-|Goal| User find a list of avaliable items by input keywords  |
-|Trigger| User clicks on 'Search' button|
-|Precondition| User is inside the Search page with EditView for input |
-|Postcondition| On Success, user finds a list of avaliable items on the page.
+|Goal| User find a list of avaliable items by input keywords and User selects an available item to see the status and info |
+|Trigger| User clicks on 'Search' button and clicks on item|
+|Precondition| User is inside the Search page with EditView for input then on a searched page with a list of available items |
+|Postcondition| On Success, user finds a list of avaliable items on the page and finds correct item.
 |Basic Flow|  
 |1| User is on Search page|
 |2| User types in keywords and clicks on 'Search' button|
 |3| System takes in inputed keywords and shows on a page with a list of avaliable items with green or yellow status besides each item|
+|4| User clicks on an item to select the item|
+|5| System takes user to selected item page with item's information and status of green or yellow|
 |Exceptions| 
 |2.0|Keyword results with no item|
 |2.1|Message showing 'zero item please search again'
@@ -263,28 +265,6 @@ User Tests:
 
 * click search with no input : System should display "no results found" background with the search bar still on top.
 * search for keywords that are known to not exist in the system : System should display "no results found" background with search bar still on top.
-
-
-**US 04.02.01**
-
->As a borrower, I want search results to show each thing not currently borrowed with its description, owner username, and status.
- 
-In list of all available items, user clicks the desired book to see it's description, along with availability and owner
-
-|Name| Selecting an item|
-|----|--------------|
-|Participating Actors| User
-|Goal| User select an available item to see the status and info |
-|Trigger| User clicks on the item|
-|Precondition| User on a searched page with a list of available items |
-|Postcondition| On Success, user finds the chosen item's status and info.
-|Basic Flow|  
-|1| User finds a list of items on a page resulted from searching|
-|2| User clicks on an item to select the item|
-|3| System takes user to selected item page with item's information and status of green or yellow|
-|Exceptions| 
-|-------|
-
 
 _**BIDDING:**_
 
