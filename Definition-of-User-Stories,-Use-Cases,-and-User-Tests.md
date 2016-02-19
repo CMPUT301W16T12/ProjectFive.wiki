@@ -31,24 +31,25 @@ User Tests:
 
 * Click '+' , then cancel entry : System should return to user page without changing anything.
 
-**US 01.02.01**
+**US 01.02.01 & US 01.03.01**
 
-> As an owner, I want to view a list of all my things, and their descriptions and statuses.
+> As an owner, I want to view a list of all my things, and I want to view one of my things, with its description and status.
 
-Inside User page, click on 'My Books' button, it will show a list of books with Title, Status (by color: green, yellow, red) and a description.
+Inside User page, click on 'My Books' button, it will show a list of books with Title, Status (by color: green, yellow, red) and a description. Inside the List, select an item and it will direct to an item page showing Status and Description (possibly with a list of bidding record)
 
-|Case Name|View Books|
+|Case Name|View Books and description|
 |----|--------------|
 |Participating Actors|Owner 
-|Goal|Show list of owner's items with status and description|
-|Trigger|Owner clicks on 'My Books'
-|Precondition|Owner inside User page and wants to view own books|
-|Postcondition|On Success, list of books with title, status, and description will be shown
+|Goal|Show list of owner's items with status and description and show selected book description and status on separate page|
+|Trigger|Owner clicks on 'My Books' then Owner clicks on one item while on 'My Books' page
+|Precondition|Owner inside User page and wants to view own books, then a more detailed description|
+|Postcondition|On Success, list of books with title, status, and description will be shown then page with one book description, bidding list if it has occurred, and status will be shown
 |Basic Flow|  |
 |1|Owner is inside 'My Books'
 |2|Owner clicks 'My Books' to view books|
-|3|System opens books page, each book listed with a title, status, and description
-|4|Owner may view as they please|
+|3|System opens 'My Books' page, where each book is listed with a title, status, and description
+|4|Owner is on 'My Books' and selects one book in the list
+|5|Owner is directed to the selected book page with a further description and status displayed|
 |Exceptions| 
 |3.0|There are no listed books|
 |3.1|System displays 'No books found'
@@ -57,27 +58,6 @@ User Tests:
 
 * try to view the my books list when the owner owns no books : System should display an empty list with a background suggesting to add some books.
 
-
-**US 01.03.01**
-
-> As an owner, I want to view one of my things, its description and status.
-
-Inside the List, select an item and it will direct to an item page showing Status and  Description (possibly with a list of bidding record)
-
-|Case Name|View Book Description|
-|----|--------------|
-|Participating Actors|Owner 
-|Goal|Show selected book description and status on separate page|
-|Trigger|Owner clicks on one item while on 'My Books' page
-|Precondition|Owner inside 'My Books' page and wants to see more detailed description|
-|Postcondition|On Success, page with one book description, bidding list if it has occurred, and status will be shown
-|Basic Flow|  |
-|1|Owner is on main page and clicks 'User Account'
-|2|Owner clicks 'My Books' to view books|
-|3|Owner is on 'My Books' and selects one book in the list
-|4|Owner is directed to the selected book page with a further description and status displayed|
-|Exceptions| 
-|-------|
 
 **US 01.04.01**
 
@@ -244,7 +224,7 @@ _**SEARCHING:**_
 
 In Search page, user inputs keywords to show a list of available items with either green or yellow status. In list of all available items, user clicks the desired book to see it's description, along with availability and owner
 
-|Name| Seach by Keywords|
+|Name| Seach by Keyword and Select|
 |----|--------------|
 |Participating Actors| User
 |Goal| User find a list of avaliable items by input keywords and User selects an available item to see the status and info |
@@ -337,7 +317,7 @@ When borrower places bid, owner receives a push notification saying that the boo
 |Postcondition|New bids are viewed
 |Basic Flow|  |
 |1|Owner views push notification on lock screen or while using phone
-|2|Owner clicks push notification to view bids|
+|2|Owner clicks push notification to view bid information regarding the one notified of|
 |3|Owner is brought to books description page, to view current list of bids made on their book
 |Exceptions| 
 |-------|
