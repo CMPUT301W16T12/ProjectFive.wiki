@@ -1,8 +1,10 @@
 _**THINGS:**_
 
-**US 01.01.01**
+**US 01.01.01/US 08.01.01**
 
 > As an owner, I want to add a thing in my things, each denoted with a clear, suitable description.
+
+> As an owner, I want to define new things while offline, and push the additions once I get connectivity.
 
 Inside User page, click on the '+' button opens to activity to input a book object with a Title and Description (possibly Genre, author, etc).
 
@@ -24,6 +26,12 @@ Inside User page, click on the '+' button opens to activity to input a book obje
 |4.0|Owner doesn't enter data|
 |4.1|Owner clicks 'add'
 |4.2|Error message telling owner the entry must fill title and description|
+|6.0|User is offline
+|6.1|System displays a page which allows the owner to input a book's information.
+|6.2|Owner clicks on 'SAVE'
+|6.3|The information is saved
+|6.4|System is Online.
+|6.5|The new item is added.
 
 User Tests:
 
@@ -500,32 +508,3 @@ Owner in my books 'library' list, owner clicks on borrowed book, owner clicks on
 |3|The book becomes available and the bid rate is reseted. 
 |Exceptions| 
 |-----|
-
-_**OFFLINE BEHAVIOR:**_
-**US 08.01.01**
-
->As an owner, I want to define new things while offline, and push the additions once I get connectivity.
-
-Owner in my books 'library' list, owner clicks on '+', entry page is shown with boxes to enter info, owner clicks 'add', message popup saying "user is offline, new books will be added when online", book is shown on list with pending status, when owner connects, book changes from pending to available.
-
-|Case Name| Offline Adding|
-|----|--------------|
-|Participating Actors|Owner 
-|Goal|Owner defines a new book during offline, for which is added once is online.
-|Trigger|Owner clicks 'ADD'; owner clicks 'SAVE' 
-|Precondition|Owner inside the 'ADD NEW BOOK' page|
-|Postcondition|On Success, a new book is added |
-|Basic Flow|  |
-|1|Owner is inside 'ADD NEW BOOK' page while offline.
-|2|Owner clicks on 'ADD'
-|3|System displays a page which allows the owner to input a book's information.
-|4|Owner clicks on 'SAVE'
-|5|The information is saved
-|6|System is Online.
-|6|The new item is added.
-|Exceptions| 
-|----------|
-
-User Testing:
-
-* User tries adding book while online: book is added according to US 01.01.01
