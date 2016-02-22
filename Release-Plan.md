@@ -1,24 +1,35 @@
 This project will be completed in two stages. The first stage will implement features which can be developed independently from the remote database.  This will be our project part 4 submission  The second stage will implement the remote database and the features that directly depend on it, and any features not implemented in the first stage.
 
 Stage 1:
+- Generate UI in XML
+    * This is expected to be completed in 4 days
+    * Justin, Omar and Gemma will work on this
+    * Feb 23 to Feb 26
 - Detailed Individual Book Views
-    * This should take 2 days and should be done first
+    * This is expected to be completed in 4 days
     * Andrew and Jen will work on this
+    * Feb 23 to Feb 26
 - Ability to Edit/Add/Delete a Book
-    * This should take 3 days
+    * This is expected to be completed in 5 days
     * Omar and Gemma will work on this
+    * Feb 29 to Mar 4
 - List of a User's Books and Statuses
-    * This may take longer, about 4 days
+    * This is expected to be completed in 5 days
     * Andrew and Justin will work on this
+    * Feb 29 to Mar 4
 - Local User Profile View
-    * This should take 2 days
-    * Omar and Jen will work on this
-- List View of Borrowed Books
-    * This may take 4 days
-    * Andrew and Gemma will work on this
+    * This is expected to be completed in 2 days
+    * Gemma, Jen and Justin will work on this
+    * Mar 7 to Mar 8
 - User Info View for Books
-    * This may take 3 days
-    * Justin and Jen will work on this
+    * This is expected to be completed in 3 days
+    * Gemma, Justin and Jen will work on this
+    * Mar 9 to 11
+- List View of Borrowed Books
+    * This is expected to be completed in 5 days
+    * Andrew and Omar will work on this
+    * Mar 7 to Mar 11
+
 
 Stage 2:
 - Remote Database (potentially ElasticSearch)
