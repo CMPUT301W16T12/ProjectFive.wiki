@@ -13,7 +13,7 @@ Four things to submit by Friday February 12th , 5pm.
 3). Release Planning:
 4). Glossary and Information Sources
 
-**Part3 Meeting - Reading Week**
+**3rd Meeting - Reading Week**
 Project Part3 : UML
 
 **4th Meeting – March 1st, 2016 at Ada**
