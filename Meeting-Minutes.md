@@ -32,15 +32,15 @@
 
 
 **Our meeting for 'parallel" programming (possibly for the rest of the project) will be at Ada, 1-25 or 1-29, roughly schedule as follow:**
-> Wed 12 - 5
 
-> Thurs 11 - late afternoon
+> Wed 12 - 5  -- Justin, Jen, Gemma
 
-> Fri 12 - 3 ish
+> Thurs 11 - calling it a day  -- Andrew, Omar, Gemma, Jen
 
-> Sat open -- with Andrew
+> Fri 12 - 3 ish -- Justin, Omar, Jen, Andrew
 
-> Sun open -- with Justin and Omar
+> Sat open -- Andrew (Anytime), Gemma (after 6:30pm)
+
+> Sun open -- Justin, Omar (Afternoon) -- Andrew, Gemma (Evening or after 5:30pm)
 
 >Note: parallel programming is borrowed from the idea of Pair programming and Shadowing, which allows two or more members work side by side an working together in different parts and ask questions/discuss as needed.
-
