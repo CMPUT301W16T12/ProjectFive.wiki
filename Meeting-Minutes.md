@@ -7,11 +7,11 @@
 
 **2nd Meeting – February 5th, 2016 at Ada**
 > Project Part 2: (see 291-RegSpecification for detail)
+
 > Four things to submit by Friday February 12th , 5pm.
 
-
-> 1). Requirement Specification|
-> 2). User Interface Mockup and Storyboard:
+| 1). Requirement Specification|
+| 2). User Interface Mockup and Storyboard:|
 > 3). Release Planning:
 > 4). Glossary and Information Sources
 
