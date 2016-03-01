@@ -510,21 +510,20 @@ Owner in my books 'library' list, owner clicks on borrowed book, owner clicks on
 |-----|
 
 
-_** PHOTOGRAPHS: **_
+_**PHOTOGRAPHS:**_
 
-**US 09.01.01/US 09.03.01**
+**US 09.01.01**
 
-> As an owner, I want to optionally attach a photograph to a thing of mine.
+> As an owner, I want to optionally attach a photograph to a thing of mine thats already existing.
+> As an owner, I want to optionally attach a photograph to a thing of mine that I'm creating the description for.
 
-> As an owner, I want to view any attached photograph for a thing.
+Inside the Item page, click on 'Edit' to make changes. Or inside User page, click on the '+' button opens page to input a book object with a Title, Description, and photo if desired. 
 
-Inside User page, click on the '+' button opens to activity to input a book object with a Title, Description, and photo if desired. After book description added or with desire to view
-
-
-|Case Name|Add Book|
+* EDIT THIS *
+|Case Name|Add Book Photo|
 |----|--------------|
 |Participating Actors|Owner 
-|Goal|Add Book to list of owned Books|
+|Goal|Add photo to book description|
 |Trigger|Owner Clicks on '+' button
 |Precondition|Owner inside User page and wants to add book|
 |Postcondition|On Success, book is added to user's list of owned books, and is available for bidding
@@ -545,3 +544,13 @@ Inside User page, click on the '+' button opens to activity to input a book obje
 |6.3|The information is saved
 |6.4|System is Online.
 |6.5|The new item is added.
+
+**US 09.02.01**
+
+> As an owner, I want to delete any attached photograph for a thing of mine.
+
+**US 09.03.01**
+
+> As an owner, I want to view any attached photograph for a thing.
+
+After book description added or with desire to view inside User page, click on 'My Books' button, it will show a list of books with Title, Status (by color: green, yellow, red), description, and photo. Inside the List, select an item and it will direct to an item page showing Status, Description, and Photo (possibly with a list of bidding record)
