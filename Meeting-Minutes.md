@@ -11,15 +11,18 @@
 > Four things to submit by Friday February 12th , 5pm.
 
 | 1). Requirement Specification|
+
 | 2). User Interface Mockup and Storyboard:|
-> 3). Release Planning:
-> 4). Glossary and Information Sources
+
+| 3). Release Planning:|
+
+| 4). Glossary and Information Sources|
 
 **3rd Meeting - Reading Week**
-Project Part3 : UML
+> Project Part3 : UML
 
 **4th Meeting – March 1st, 2016 at Ada**
-Project Part 4:  for this part, we would like to get together by 2 or 3 people in a group doing 1/2 to 2/3 of the coding, most of it except ElasticSearch and extra added.
+> Project Part 4:  for this part, we would like to get together by 2 or 3 people in a group doing 1/2 to 2/3 of the coding, most of it except ElasticSearch and extra added.
 We will be doing regression testing to test the project with each additional feature. 
 We are planning to have the coder to test on each section he or she coded.
 We need to update user cases to account for the extra part prof added
