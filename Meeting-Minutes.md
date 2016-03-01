@@ -30,11 +30,16 @@
 
 > We need to update user cases to account for the extra part prof added
 
-*Our meeting for 'parallel" programming will be at Ada, 1-25 or 1-29, roughly schedule as follow:*
+
+**Our meeting for 'parallel" programming (possibly for the rest of the project) will be at Ada, 1-25 or 1-29, roughly schedule as follow:**
 > Wed 12 - 5
+
 > Thurs 11 - late afternoon
+
 > Fri 12 - 3 ish
+
 > Sat open -- with Andrew
+
 > Sun open -- with Justin and Omar
 
 >Note: parallel programming is borrowed from the idea of Pair programming and Shadowing, which allows two or more members work side by side an working together in different parts and ask questions/discuss as needed.
