@@ -508,3 +508,40 @@ Owner in my books 'library' list, owner clicks on borrowed book, owner clicks on
 |3|The book becomes available and the bid rate is reseted. 
 |Exceptions| 
 |-----|
+
+
+_** PHOTOGRAPHS: **_
+
+**US 09.01.01/US 09.03.01**
+
+> As an owner, I want to optionally attach a photograph to a thing of mine.
+
+> As an owner, I want to view any attached photograph for a thing.
+
+Inside User page, click on the '+' button opens to activity to input a book object with a Title, Description, and photo if desired. After book description added or with desire to view
+
+
+|Case Name|Add Book|
+|----|--------------|
+|Participating Actors|Owner 
+|Goal|Add Book to list of owned Books|
+|Trigger|Owner Clicks on '+' button
+|Precondition|Owner inside User page and wants to add book|
+|Postcondition|On Success, book is added to user's list of owned books, and is available for bidding
+|Basic Flow|  |
+|1|Owner is inside User Page
+|2|Owner clicks '+' to add book|
+|3|System opens new page with entry spaces for Title and Description
+|4|Owner enters title and description|
+|5|Owner clicks 'add'
+|6|book is added to user's list of owned books, and is available for bidding|
+|Exceptions| 
+|4.0|Owner doesn't enter data|
+|4.1|Owner clicks 'add'
+|4.2|Error message telling owner the entry must fill title and description|
+|6.0|User is offline
+|6.1|System displays a page which allows the owner to input a book's information.
+|6.2|Owner clicks on 'SAVE'
+|6.3|The information is saved
+|6.4|System is Online.
+|6.5|The new item is added.
