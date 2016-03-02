@@ -514,26 +514,24 @@ _**PHOTOGRAPHS:**_
 
 **US 09.01.01**
 
-> As an owner, I want to optionally attach a photograph to a thing of mine thats already existing.
-> As an owner, I want to optionally attach a photograph to a thing of mine that I'm creating the description for.
+> As an owner, I want to optionally attach a photograph to a book listing of mine
 
-Inside the Item page, click on 'Edit' to make changes. Or inside User page, click on the '+' button opens page to input a book object with a Title, Description, and photo if desired. 
+Inside the Item page, click on 'Edit' to make changes.
 
-* EDIT THIS *
 |Case Name|Add Book Photo|
 |----|--------------|
 |Participating Actors|Owner 
 |Goal|Add photo to book description|
-|Trigger|Owner Clicks on '+' button
-|Precondition|Owner inside User page and wants to add book|
-|Postcondition|On Success, book is added to user's list of owned books, and is available for bidding
+|Trigger|Owner Clicks on 'Edit' button
+|Precondition|Owner inside book description page|
+|Postcondition|On Success, book photo is attached to book description page
 |Basic Flow|  |
-|1|Owner is inside User Page
-|2|Owner clicks '+' to add book|
-|3|System opens new page with entry spaces for Title and Description
-|4|Owner enters title and description|
-|5|Owner clicks 'add'
-|6|book is added to user's list of owned books, and is available for bidding|
+|1|Owner is inside 'My Books' page
+|2|Owner clicks on one book listing |
+|3|System opens new page with full book description
+|4|Owner clicks on 'Edit' |
+|5|System opens editable book description page and owner clicks 'Add Photo'
+|6|Owner| _EDIT HERE BASED ON PHOTO OPEN DECISION_
 |Exceptions| 
 |4.0|Owner doesn't enter data|
 |4.1|Owner clicks 'add'
@@ -549,8 +547,30 @@ Inside the Item page, click on 'Edit' to make changes. Or inside User page, clic
 
 > As an owner, I want to delete any attached photograph for a thing of mine.
 
+Inside the Item page, click on 'Edit' to make changes.
+
 **US 09.03.01**
 
 > As an owner, I want to view any attached photograph for a thing.
 
 After book description added or with desire to view inside User page, click on 'My Books' button, it will show a list of books with Title, Status (by color: green, yellow, red), description, and photo. Inside the List, select an item and it will direct to an item page showing Status, Description, and Photo (possibly with a list of bidding record)
+
+**US 09.04.01**
+
+> As a sys admin. I want each photograph to be under 65536 bytes in size.
+
+_USE CASE ENTER HERE_
+
+_**LOCATION:**_
+
+**US 10.01.01**
+
+> As an owner, I want to specify a geo location on a map of where to receive a book, when I accept a bid on a book
+
+After owner clicks 'Accept Bid' button on a particular bid, a window will be brought up to display a geo location of the owner's desired pick up location. _MAYBE EDIT THIS BASED ON APP DESIGN_
+
+**US 10.02.01**
+
+> As a borrower, I want to view the geo location of where to receive a book I will be borrowing.
+
+After an loaner has selected borrowers bid, they will be able to view the geolocation of the loaner's desired pickup location. _MAYBE EDIT THIS BASED ON APP DESIGN_
