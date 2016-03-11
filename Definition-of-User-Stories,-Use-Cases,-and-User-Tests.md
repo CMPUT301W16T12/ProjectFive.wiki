@@ -3,7 +3,6 @@ _**THINGS:**_
 **US 01.01.01/US 08.01.01**
 
 > As an owner, I want to add a thing in my things, each denoted with a clear, suitable description.
-
 > As an owner, I want to define new things while offline, and push the additions once I get connectivity.
 
 Inside User page, click on the '+' button opens to activity to input a book object with a Title and Description (possibly Genre, author, etc).
@@ -34,41 +33,37 @@ Inside User page, click on the '+' button opens to activity to input a book obje
 |6.5|The new item is added.
 
 User Tests:
-
 * Try to add a new book with no name or description : System should notify that the fields are empty.
-
 * Click '+' , then cancel entry : System should return to user page without changing anything.
 
-**US 01.02.01 & US 01.03.01**
+**US 01.02.01, US 01.03.01 & US 09.03.01**
 
-> As an owner, I want to view a list of all my things, and I want to view one of my things, with its description and status.
+> As an owner, I want to view a list of all my things, and I want to view one of my things, with its description, photo and status.
 
-Inside User page, click on 'My Books' button, it will show a list of books with Title, Status (by color: green, yellow, red) and a description. Inside the List, select an item and it will direct to an item page showing Status and Description (possibly with a list of bidding record)
+Inside User page, click on 'My Books' button, it will show a list of books with Title, Status (by color: green, yellow, red) and a description. Inside the List, select an item and it will direct to an item page showing Status, Photo and Description (possibly with a list of bidding record)
 
 |Case Name|View Books and description|
 |----|--------------|
 |Participating Actors|Owner 
-|Goal|Show list of owner's items with status and description and show selected book description and status on separate page|
+|Goal|Show list of owner's items with status and description and show selected book description, photo and status on separate page|
 |Trigger|Owner clicks on 'My Books' then Owner clicks on one item while on 'My Books' page
 |Precondition|Owner inside User page and wants to view own books, then a more detailed description|
-|Postcondition|On Success, list of books with title, status, and description will be shown then page with one book description, bidding list if it has occurred, and status will be shown
+|Postcondition|On Success, list of books with title, status, and description will be shown then page with one book description, bidding list if it has occurred, photo and status will be shown
 |Basic Flow|  |
 |1|Owner is inside 'My Books'
 |2|Owner clicks 'My Books' to view books|
 |3|System opens 'My Books' page, where each book is listed with a title, status, and description
 |4|Owner is on 'My Books' and selects one book in the list
-|5|Owner is directed to the selected book page with a further description and status displayed|
+|5|Owner is directed to the selected book page with a further description, photo and status displayed|
 |Exceptions| 
 |3.0|There are no listed books|
 |3.1|System displays 'No books found'
 
 User Tests:
-
 * try to view the my books list when the owner owns no books : System should display an empty list with a background suggesting to add some books.
 
 
 **US 01.04.01**
-
 > As an owner, I want to edit a thing in my things.
 
 Inside the Item page, click on 'Edit' to make changes.
@@ -98,7 +93,6 @@ User Tests:
 * click edit, cancel editing : System should discard all changes to the textboxes, and return to the list.
 
 **US 01.05.01**
-
 > As an owner, I want to delete a thing in my things
 
 Inside the Item page, click on 'Delete' to make remove item from the List.
@@ -123,13 +117,11 @@ Inside the Item page, click on 'Delete' to make remove item from the List.
 |-----||
 
 User Tests: 
-
 * click delete, click 'no' in "are you sure?" popup : System should return to book view without deleting.
 
 _**Status**_
 
 **US 02.01.01**
-
 > As an owner or borrower, I want a thing to have a status of one of: available, bidded, or borrowed.
 
 In any list of books, a book list item would show a colored circle indicating the status: Green = available, Yellow = Bidded, Red = borrowed. 
@@ -153,7 +145,6 @@ In any list of books, a book list item would show a colored circle indicating th
 _**USER PROFILE:**_
 
 **US 03.01.01**
-
 > As a user, I want a profile with a unique username and my contact information.
 
 In User Profile page, it shows username and contact info. 
@@ -173,7 +164,6 @@ In User Profile page, it shows username and contact info.
 |-------|
 
 **US 03.02.01**
-
 > As a user, I want to edit the contact information in my profile.
 
 In User Profile page, click on 'Edit' to edit contact information.
@@ -204,7 +194,6 @@ User Tests:
 
 
 **US 03.03.01**
-
 >As a user, I want to, when a username is presented for a thing, retrieve and show its contact information.
 
 In the List, each item has owner's user name besides and click on th user name to show owner's contact information.
@@ -227,7 +216,6 @@ In the List, each item has owner's user name besides and click on th user name t
 _**SEARCHING:**_
 
 **US 04.01.01 & US 04.02.01**
-
 >As a borrower, I want to specify a set of keywords, and search for all things not currently borrowed  with its description, owner username, and status.
 
 In Search page, user inputs keywords to show a list of available items with either green or yellow status. In list of all available items, user clicks the desired book to see it's description, along with availability and owner
@@ -257,7 +245,6 @@ User Tests:
 _**BIDDING:**_
 
 **US 05.01.01**
-
 >As a borrower, I want to bid for an available thing, with a monetary rate (in dollars per hour).
 
 In the thing's page, user clicks bid, and a pop-up appears to decide the monetary rate. after the rate is entered, the user clicks "bid" to bid on the item with the inputed rate.
@@ -287,7 +274,6 @@ User Tests:
 
 
 **US 05.02.01**
-
 >As a borrower, I want to view a list of things I have bidded on that are pending, each thing with its description, owner username, and my bid.
 
 Borrower in user profile, borrower clicks on 'my bids' button', borrower is shown list of stuff that they have bidded on
@@ -311,7 +297,6 @@ User Tests:
 * user has not bid on anything, clicks my bids : System should display "no results found" background.
 
 **US 05.03.01**
-
 >As an owner, I want to be notified of a bid.
 
 When borrower places bid, owner receives a push notification saying that the book has a new bid placed on it. clicking the notification will send the owner to the book's page showing the bids on it.
@@ -331,7 +316,6 @@ When borrower places bid, owner receives a push notification saying that the boo
 |-------|
 
 **US 05.04.01**
-
 >As an owner, I want to view a list of my things with bids.
 
 Owner in user profile, owner clicks on my books 'library', owner clicks on filter-by, owner gets a popup asking to choose any/all of 3 filters corresponding to the status, owner chooses 'Bidded' and 'ok', owner is shown list of only books that have a bidded status
@@ -354,13 +338,10 @@ Owner in user profile, owner clicks on my books 'library', owner clicks on filte
 |-----|
 
 User Tests:
-
 * user has no bids on any of their books, filters by bidded : System should display "no results found" background.
 
 **US 05.05.01**
-
 >As an owner, I want to view the bids on one of my things.
-
 
 Owner in my books 'library', owner selects book to view, book page is shown. If book is bidded on, the book page shows the bids.
 
@@ -380,13 +361,10 @@ Owner in my books 'library', owner selects book to view, book page is shown. If 
 |-------|
 
 User Tests:
-
 * user opens a book with no bids on it: system shows book is available
 
 **US 05.06.01**
-
 >As an owner, I want to accept a bid on one of my things, setting its status to borrowed. (Any other bids are declined.)
-
 
 Owner in book page, owner selects bid, popup appears asking to accept or decline, owner chooses accept, book is set to borrowed, all other bids auto decline, borrower receives notification that bid has been accepted.
 
@@ -408,7 +386,6 @@ Owner in book page, owner selects bid, popup appears asking to accept or decline
 |3.0|no bids made, nothing to select|
 
 **US 05.07.01**
-
 >As an owner, I want to decline a bid on one of my things.
 
 Owner in book page, owner selects bid, popup appears asking to accept or decline, owner chooses decline, bid removed from bids list, borrower receives notification saying that the bid was declined
@@ -434,7 +411,6 @@ Owner in book page, owner selects bid, popup appears asking to accept or decline
 
 _**BORROWING:**_
 **US 06.01.01**
-
 >As a borrower, I want to view a list of things I am borrowing, each thing with its description and owner username.
 
 Borrower in user page, borrower clicks on 'borrowed books', list with all currently borrowed books is shown,user clicks on book to see description, owner, and rate at which the book is borrowed
@@ -461,7 +437,6 @@ User Tests:
 * user has not borrowed anything, clicks borrowed books : System should display "no results found" background.
 
 **US 06.02.01**
-
 >As an owner, I want to view a list of my things being borrowed, each thing with its description and borrower username.
 
 Owner in user profile, owner clicks on my books 'library', owner clicks on filter-by, owner gets a popup asking to choose any/all of 3 filters corresponding to the status, owner chooses 'Borrowed' and 'ok', owner is shown list of only his books that have a borrowed status, owner clicks on book to see description, borrower, and rate.
@@ -490,7 +465,6 @@ User Tests:
 _**RETURNING:**_
 
 **US 07.01.01**
-
 >As an owner, I want to set a borrowed thing to be available when it is returned.
 
 Owner in my books 'library' list, owner clicks on borrowed book, owner clicks on returned, book is set to available and the bid rate is cleared.
@@ -513,7 +487,6 @@ Owner in my books 'library' list, owner clicks on borrowed book, owner clicks on
 _**PHOTOGRAPHS:**_
 
 **US 09.01.01**
-
 > As an owner, I want to optionally attach a photograph to a book listing of mine
 
 Inside the Item page, click on 'Edit' to make changes.
@@ -523,7 +496,7 @@ Inside the Item page, click on 'Edit' to make changes.
 |Participating Actors|Owner 
 |Goal|Add photo to book description|
 |Trigger|Owner Clicks on 'Edit' button
-|Precondition|Owner inside book description page|
+|Precondition|Owner inside book description page, Has device with camera|
 |Postcondition|On Success, book photo is attached to book description page
 |Basic Flow|  |
 |1|Owner is inside 'My Books' page
@@ -531,35 +504,51 @@ Inside the Item page, click on 'Edit' to make changes.
 |3|System opens new page with full book description
 |4|Owner clicks on 'Edit' |
 |5|System opens editable book description page and owner clicks 'Add Photo'
-|6|Owner| _EDIT HERE BASED ON PHOTO OPEN DECISION_
+|6|System opens external camera and does not return until photo is taken and accepted|
+|7|Owner clicks 'Save' to save edited description
+|8|System adds photo and returns to book description page|
 |Exceptions| 
-|4.0|Owner doesn't enter data|
-|4.1|Owner clicks 'add'
-|4.2|Error message telling owner the entry must fill title and description|
-|6.0|User is offline
-|6.1|System displays a page which allows the owner to input a book's information.
-|6.2|Owner clicks on 'SAVE'
-|6.3|The information is saved
-|6.4|System is Online.
-|6.5|The new item is added.
+|4.0|Owner doesn't add photo|
+|4.1|system returns to editable book description page
+|5.0|User is offline
+|5.1|System opens camera to take and choose
+|5.2|Owner clicks on 'SAVE'
+|5.3|The information is saved
+|5.4|System is Online.
+|5.5|The new photo is added.
 
 **US 09.02.01**
-
 > As an owner, I want to delete any attached photograph for a thing of mine.
 
 Inside the Item page, click on 'Edit' to make changes.
 
-**US 09.03.01**
+|Case Name|Delete Book Photo|
+|----|--------------|
+|Participating Actors|Owner 
+|Goal|Delete photo from book description|
+|Trigger|Owner Clicks on 'Edit' button
+|Precondition|Owner inside book description page|
+|Postcondition|On Success, book photo is removed from book description page
+|Basic Flow|  |
+|1|Owner is inside 'My Books' page
+|2|Owner clicks on one book listing |
+|3|System opens new page with full book description
+|4|Owner clicks on 'Edit' |
+|5|System opens editable book description page and owner clicks 'Delete Photo' underneath the photo
+|6|Owner clicks 'Save' to save edited description|
+|8|System deletes photo and returns to book description page|
+|Exceptions| 
+|5.0|User is offline
+|5.1|User clicks 'Delete Photo' underneath the photo
+|5.2|Owner clicks on 'SAVE'
+|5.3|The information is saved
+|5.4|System is Online.
+|5.5|The photo is deleted.
 
-> As an owner, I want to view any attached photograph for a thing.
-
-After book description added or with desire to view inside User page, click on 'My Books' button, it will show a list of books with Title, Status (by color: green, yellow, red), description, and photo. Inside the List, select an item and it will direct to an item page showing Status, Description, and Photo (possibly with a list of bidding record)
 
 **US 09.04.01**
 
-> As a sys admin. I want each photograph to be under 65536 bytes in size.
-
-_USE CASE ENTER HERE_
+> As a sys admin. I want each photograph to be under 65536 bytes in size. _Should this be included here without a use case?_
 
 _**LOCATION:**_
 
