@@ -1,6 +1,6 @@
 _**THINGS:**_
 
-**US 01.01.01/US 08.01.01**
+**US 01.01.01 & US 08.01.01**
 
 > As an owner, I want to add a thing in my things, each denoted with a clear, suitable description.
 > As an owner, I want to define new things while offline, and push the additions once I get connectivity.
@@ -548,7 +548,8 @@ Inside the Item page, click on 'Edit' to make changes.
 
 **US 09.04.01**
 
-> As a sys admin. I want each photograph to be under 65536 bytes in size. _Should this be included here without a use case?_
+> As a sys admin. I want each photograph to be under 65536 bytes in size.
+ _^^SHOULD THIS STILL BE HERE WITHOUT A USE CASE?^^_
 
 _**LOCATION:**_
 
@@ -556,10 +557,44 @@ _**LOCATION:**_
 
 > As an owner, I want to specify a geo location on a map of where to receive a book, when I accept a bid on a book
 
-After owner clicks 'Accept Bid' button on a particular bid, a window will be brought up to display a geo location of the owner's desired pick up location. _MAYBE EDIT THIS BASED ON APP DESIGN_
+After owner clicks 'Accept Bid' button on a particular bid, the owner will be directed to a google map where they can select the place they wish for the book to be picked up _EDIT THIS BASED ON APP DESIGN?_
+
+|Case Name|Specify Pickup Location|
+|----|--------------|
+|Participating Actors|Owner
+|Goal|Specify Book Pickup Location on Map|
+|Trigger|Accept Bid
+|Precondition|Owner has Google Maps app|
+|Postcondition|On Success, pickup location marked and saved on book description page only for borrower to see
+|Basic Flow|  |
+|1|Bid is accepted
+|2|Book is marked as borrowed and borrower receives notification that bid was accepted|
+|3|On book page, owner clicks button 'Select Pickup Location'
+|4|Owner is directed to google maps where they select the location|
+|5|Owner clicks done and is brought back to book page, with their location saved
+|Exceptions
+|5.0|owner clicks done but hasn't selected location
+|5.1|pop up reminds owner they must select location to continue|
 
 **US 10.02.01**
 
-> As a borrower, I want to view the geo location of where to receive a book I will be borrowing.
+> As a borrower, I want to view the geo location of where to receive a book I will be borrowing. 
 
-After an loaner has selected borrowers bid, they will be able to view the geolocation of the loaner's desired pickup location. _MAYBE EDIT THIS BASED ON APP DESIGN_
+After owner clicks 'Accept Bid' button on a particular bid, they will be able to view the geolocation of the loaner's desired pickup location on a google map. _EDIT THIS BASED ON APP DESIGN?_
+
+|Case Name|View Pickup Location|
+|----|--------------|
+|Participating Actors|Borrower
+|Goal|View Book Pickup Location on Map|
+|Trigger|Borrower's book bid is accepted
+|Precondition|Borrower has Google Maps app|
+|Postcondition|On Success, pickup location marked and saved on book description page 
+|Basic Flow|  |
+|1|Bid is accepted
+|2|Book is marked as borrowed and borrower receives notification that bid was accepted|
+|3|Borrower on book page, clicks 'View Pickup Location'
+|4|Borrower is directed to google maps where they can view the location|
+|5|Owner clicks done and is brought back to book page
+|Exceptions
+|3.0|Borrower clicks button but does not have google maps
+|3.1|App reminds borrower they cannot view the location without Google maps, must download to continue|
