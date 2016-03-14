@@ -546,10 +546,6 @@ Inside the Item page, click on 'Edit' to make changes.
 |5.5|The photo is deleted.
 
 
-**US 09.04.01**
-
-> As a sys admin. I want each photograph to be under 65536 bytes in size.
-
 _**LOCATION:**_
 
 **US 10.01.01**
