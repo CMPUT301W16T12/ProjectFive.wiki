@@ -1,6 +1,6 @@
 This project will be completed in two stages. The first stage will implement features which can be developed independently from the remote database.  This will be our project part 4 submission  The second stage will implement the remote database and the features that directly depend on it, and any features not implemented in the first stage.
 
-Stage 1:
+Plan for Stage 1:
 - Generate UI in XML
     * This is expected to be completed in 4 days
     * Justin, Omar and Gemma will work on this
@@ -29,6 +29,25 @@ Stage 1:
     * This is expected to be completed in 5 days
     * Andrew and Omar will work on this
     * Mar 7 to Mar 11
+
+
+Actual for Stage 1:
+- XML Setup
+    * Jen, Justin and Andrew
+    * Feb 28 to Mar 7
+- Basic MVC Setup
+    * Andrew and Omar
+    * Mar 2 to Mar 7
+- Basic Login Functionality
+    * Andrew
+    * Mar 10
+- Book Views and Functionality
+    * Andrew, Omar and Justin
+    * Mar 11 to Mar 13
+- Bidding Functionality
+    * Omar
+    * Mar 14
+
 
 
 Stage 2:
