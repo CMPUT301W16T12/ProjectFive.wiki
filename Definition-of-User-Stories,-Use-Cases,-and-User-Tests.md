@@ -549,7 +549,6 @@ Inside the Item page, click on 'Edit' to make changes.
 **US 09.04.01**
 
 > As a sys admin. I want each photograph to be under 65536 bytes in size.
- _^^SHOULD THIS STILL BE HERE WITHOUT A USE CASE?^^_
 
 _**LOCATION:**_
 
@@ -557,7 +556,7 @@ _**LOCATION:**_
 
 > As an owner, I want to specify a geo location on a map of where to receive a book, when I accept a bid on a book
 
-After owner clicks 'Accept Bid' button on a particular bid, the owner will be directed to a google map where they can select the place they wish for the book to be picked up _EDIT THIS BASED ON APP DESIGN?_
+After owner clicks 'Accept Bid' button on a particular bid, the owner will be directed to a google map where they can select the place they wish for the book to be picked up 
 
 |Case Name|Specify Pickup Location|
 |----|--------------|
@@ -580,7 +579,7 @@ After owner clicks 'Accept Bid' button on a particular bid, the owner will be di
 
 > As a borrower, I want to view the geo location of where to receive a book I will be borrowing. 
 
-After owner clicks 'Accept Bid' button on a particular bid, they will be able to view the geolocation of the loaner's desired pickup location on a google map. _EDIT THIS BASED ON APP DESIGN?_
+After owner clicks 'Accept Bid' button on a particular bid, they will be able to view the geolocation of the loaner's desired pickup location on a google map. 
 
 |Case Name|View Pickup Location|
 |----|--------------|
