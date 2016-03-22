@@ -53,7 +53,9 @@ Actual for Stage 1:
 Stage 2:
 - Remote Database (potentially ElasticSearch)
 - Login and Registration
+    * Gemma
 - Ability to Update User Profile with Database
+    * Gemma & someone (put your name here)
 - Ability to search the Database with Keywords and Statuses
 - Bidding System
 - Bidding Views
