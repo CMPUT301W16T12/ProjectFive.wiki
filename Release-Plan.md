@@ -76,3 +76,6 @@ Stage 2:
     * Omar
 - UI imports
    * Should do at the end, after core functionality completed
+
+"Don't worry about time for this" 
+    - Kent Rasmussen, Lab 11 March 22 18:28
