@@ -52,14 +52,27 @@ Actual for Stage 1:
 
 Stage 2:
 - Remote Database (potentially ElasticSearch)
+    * Jen & Andrew
+    * Starting with wrapper
 - Login and Registration
     * Gemma
 - Ability to Update User Profile with Database
     * Gemma & someone (put your name here)
 - Ability to search the Database with Keywords and Statuses
+    *  Jen & Andrew (working towards)
 - Bidding System
+    * Omar - ability to accept or reject bids
+    * Then Bid Notifications - Omar, back end
 - Bidding Views
-- Bid Notifications
+    * Stuff the owner has bidded on, only available after database made
+    * Justin
 - Pushing Books Edited Offline to Database when Connected
-- Owner/Borrower map view after bid selection
-- Add photo to book view
+    * TBA
+- Owner/Borrower map view (google) after bid selection
+    * Omar
+- Add photo to book view with camera
+    * Justin
+- WOW item: different language functionality
+    * Omar
+- UI imports
+   * Should do at the end, after core functionality completed
