@@ -73,7 +73,8 @@ Stage 2:
 - Add photo to book view with camera
     * Justin
 - WOW item: different language functionality
-    * Omar
+    * Omar - Arabic
+    * Andrew - French
 - UI imports
    * Should do at the end, after core functionality completed
 
