@@ -61,3 +61,5 @@ Stage 2:
 - Bidding Views
 - Bid Notifications
 - Pushing Books Edited Offline to Database when Connected
+- Owner/Borrower map view after bid selection
+- Add photo to book view
