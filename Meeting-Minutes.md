@@ -44,3 +44,22 @@
 > Sun open -- Justin, Omar (Afternoon) -- Andrew, Gemma (Evening or after 5:30pm)
 
 >Note: parallel programming is borrowed from the idea of Pair programming and Shadowing, which allows two or more members work side by side an working together in different parts and ask questions/discuss as needed.
+
+**Group Meeting on March 22nd, 2016 during Tuesday Lab**
+
+> As per our meeting discussion, we all have signed up for the tasks, generally.
+> The information according to the release planning is as followed:  
+> Remote Database (potentially ElasticSearch) - Jen & Andrew
+> Starting with wrapper
+> Login and Registration - Gemma
+> Ability to Update User Profile with Database - Gemma & someone (put your name here)
+> Ability to search the Database with Keywords and Statuses - Jen & Andrew (working towards)
+> Bidding System - Omar - ability to accept or reject bids
+> Then Bid Notifications - Omar, back end
+> Bidding Views
+> Stuff the owner has bidded on, only available after database made - Justin
+> Pushing Books Edited Offline to Database when Connected - TBA
+> Owner/Borrower map view (google) after bid selection - Omar
+> Add photo to book view with camera - Justin
+> WOW item: different language functionality: Omar - Arabic, Andrew - French
+> UI imports - Should do at the end, after core functionality completed
