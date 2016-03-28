@@ -47,19 +47,33 @@
 
 **Group Meeting on March 22nd, 2016 during Tuesday Lab**
 
-> As per our meeting discussion, we all have signed up for the tasks, generally.
-> The information according to the release planning is as followed:  
+> As per our discussion during the meeting, we all have signed up for the tasks, generally.
+> The details as written on release planning are as followed:  
+
 > Remote Database (potentially ElasticSearch) - Jen & Andrew
+
 > Starting with wrapper
+
 > Login and Registration - Gemma
+
 > Ability to Update User Profile with Database - Gemma & someone (put your name here)
+
 > Ability to search the Database with Keywords and Statuses - Jen & Andrew (working towards)
+
 > Bidding System - Omar - ability to accept or reject bids
+
 > Then Bid Notifications - Omar, back end
+
 > Bidding Views
+
 > Stuff the owner has bidded on, only available after database made - Justin
+
 > Pushing Books Edited Offline to Database when Connected - TBA
+
 > Owner/Borrower map view (google) after bid selection - Omar
+
 > Add photo to book view with camera - Justin
+
 > WOW item: different language functionality: Omar - Arabic, Andrew - French
+
 > UI imports - Should do at the end, after core functionality completed
