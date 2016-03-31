@@ -13,9 +13,9 @@ Strategy for displaying list items borrowed from http://stackoverflow.com/questi
 Strategy for displaying Alert Dialogs borrowed from http://stackoverflow.com/questions/10903754/input-text-dialog-android by Aaron
 
 [Elastic Search] (https://www.elastic.co/)
+'''
+Copyright [2016] [Elastic Search]
 
-Copyright [yyyy] [name of copyright owner]
-```
 Licensed under the Apache License, Version 2.0 (the "License");
 you may not use this file except in compliance with the License.
 You may obtain a copy of the License at
@@ -28,15 +28,4 @@ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
 See the License for the specific language governing permissions and
 limitations under the License.
 
-COMMUNITY
-
-Overview
-Conferences
-Summer of Code
-Getting Started
-The Apache Way
-Travel Assistance
-Get Involved
-Community FAQ
-INNOVATION
 ```
