@@ -15,6 +15,11 @@ Strategy for displaying Alert Dialogs borrowed from http://stackoverflow.com/que
 ####IDE
 [Android Studio] (http://developer.android.com/sdk/index.html?gclid=CPr8y77268sCFQYIaQod2o0PKQ)
 
+####StoryBoard
+
+####UML Class Diagram
+
+####Software Reuse
 [Elastic Search] (https://www.elastic.co/)
 ```
 Copyright [2016] [Elastic Search]
