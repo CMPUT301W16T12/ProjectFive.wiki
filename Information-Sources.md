@@ -12,7 +12,7 @@ Strategy for displaying list items borrowed from http://stackoverflow.com/questi
 
 Strategy for displaying Alert Dialogs borrowed from http://stackoverflow.com/questions/10903754/input-text-dialog-android by Aaron
 
-#IDE
+####IDE
 [Android Studio] (http://developer.android.com/sdk/index.html?gclid=CPr8y77268sCFQYIaQod2o0PKQ)
 
 [Elastic Search] (https://www.elastic.co/)
