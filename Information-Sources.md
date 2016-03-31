@@ -19,6 +19,7 @@ Strategy for displaying Alert Dialogs borrowed from http://stackoverflow.com/que
 [Adobe Illustrator] (http://www.adobe.com/ca/products/illustrator.html)
 
 ####UML Class Diagram
+[Dia] (https://wiki.gnome.org/action/show/Apps/Dia?action=show&redirect=Dia)
 
 ####Software Reuse
 [Elastic Search] (https://www.elastic.co/guide/index.html)
