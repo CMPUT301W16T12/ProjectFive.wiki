@@ -13,7 +13,7 @@ Strategy for displaying list items borrowed from http://stackoverflow.com/questi
 Strategy for displaying Alert Dialogs borrowed from http://stackoverflow.com/questions/10903754/input-text-dialog-android by Aaron
 
 [Elastic Search] (https://www.elastic.co/)
-'''
+```
 Copyright [2016] [Elastic Search]
 
 Licensed under the Apache License, Version 2.0 (the "License");
