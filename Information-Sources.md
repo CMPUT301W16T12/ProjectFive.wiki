@@ -1,16 +1,19 @@
-For storing and searching data in our project, we plan to use [Elasticsearch](https://www.elastic.co/guide/index.html).
+####MVC architecture 
+[FillerCreep app] (https://github.com/abramhindle/FillerCreepForAndroid)
 
-We modeled our MVC architecture off of the [FillerCreep app](https://github.com/abramhindle/FillerCreepForAndroid).
+####Icon
+[Phone Icon] (http://icons.mysitemyway.com/legacy-icon/081614-glossy-waxed-wood-icon-business-phone-solid/)
 
-For the phone icon, it is copied from http://icons.mysitemyway.com/legacy-icon/081614-glossy-waxed-wood-icon-business-phone-solid/
+[Email icon] (http://iconizer.net/en/search/4/mail)
 
-For email icon, it is copied from http://iconizer.net/en/search/4/mail
+####Book data
+[book title and description] (http://www.goodreads.com/list/show/276.Best_Book_Titles) 
+>Please note that all data is copied as fictional.
 
-For the book title and description, it is copied from http://www.goodreads.com/list/show/276.Best_Book_Titles. Please note that all data is copied as fictional.
+####Strategy for displaying:
+[List items] (http://stackoverflow.com/questions/11281952/listview-with-customized-row-layout-android by Sajmon on 1 July 2012, accessed 29 January 2016)
 
-Strategy for displaying list items borrowed from http://stackoverflow.com/questions/11281952/listview-with-customized-row-layout-android by Sajmon on 1 July 2012, accessed 29 January 2016.
-
-Strategy for displaying Alert Dialogs borrowed from http://stackoverflow.com/questions/10903754/input-text-dialog-android by Aaron
+[Alert Dialogs] (http://stackoverflow.com/questions/10903754/input-text-dialog-android by Aaron)
 
 ####IDE
 [Android Studio] (http://developer.android.com/sdk/index.html?gclid=CPr8y77268sCFQYIaQod2o0PKQ)
