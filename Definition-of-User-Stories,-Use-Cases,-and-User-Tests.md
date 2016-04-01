@@ -594,24 +594,3 @@ After owner clicks 'Accept Bid' button on a particular bid, they will be able to
 |3.0|Borrower clicks button but does not have google maps
 |3.1|App reminds borrower they cannot view the location without Google maps, must download to continue|
 
-**WOW**
-
-> As a user, I want the app to be in the same language as my phone, or English if language not supported. 
-(Languages supported: English, Arabic, French.) 
-
-When the app begins to run on the phone, the user will be able to view in Arabic or French according to the language of his or her phone. Otherwise, the app is running in English. 
-
-|Case Name|Display Language|
-|----|--------------|
-|Participating Actors|User
-|Goal|Using the app in English, Arabic or French|
-|Trigger|Click to run the app|
-|Precondition|The language chosen in user's phone other than English|
-|Postcondition|On Success, the app is running in Arabic or French or English 
-|Basic Flow|  |
-|1|User's phone language is set to Arabic, French or other languages besides English.
-|2|User clicks to run the app.|
-|3|The app starts in Arabic or French or English for languages not supported.
-|Exceptions
-|3.0|The app is not able to display properly by the specified language.
-|3.1|The app results in errors while it's running on the phone |
