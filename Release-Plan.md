@@ -89,7 +89,6 @@ Stage 2:
 Note: 
 - Status on items page?? (not just in the list)
 - replace Owner to their name
-- bid button needs to work
 - get notification from received bids
 - bid status on a separate view???
 - 5.6.1
@@ -100,6 +99,7 @@ Note:
 
 Done:
 - Bids 
+- bid button is fixed and works now
 - map and location
 - Author
 - XML content
