@@ -81,9 +81,26 @@ Stage 2:
 "Don't worry about time for this" 
     - Kent Rasmussen, Lab 11 March 22 18:28
 
-Latest Update on March 31, 2016 6:15pm
+##Latest Update on March 31, 2016 6:15pm
 - Urgent: Elastic Search: pulling/pushing to Database (includes UserProfile, Mybook list, search book)
 - Integrate all together (includes map, user, books, bids, login/register)
-- Bids - Omar
-- map and location are done - Omar
-- Author done - Justin
+- Testcases
+- Offline behavior; push it when online
+Note: 
+- Status on items page?? (not just in the list)
+- replace Owner to their name
+- bid button needs to work
+- get notification from received bids
+- bid status on a separate view???
+- 5.6.1
+- 5.7.1
+- borrowing??
+- returning??
+
+
+Done:
+- Bids 
+- map and location
+- Author
+- XML content
+- photographs
