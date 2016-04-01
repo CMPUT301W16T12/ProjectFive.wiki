@@ -103,4 +103,4 @@ Done:
 - map and location
 - Author
 - XML content
-- photographs
+- photographs/ camera
