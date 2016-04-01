@@ -80,3 +80,10 @@ Stage 2:
 
 "Don't worry about time for this" 
     - Kent Rasmussen, Lab 11 March 22 18:28
+
+Latest Update on March 31, 2016 6:15pm
+- Urgent: Elastic Search: pulling/pushing to Database (includes UserProfile, Mybook list, search book)
+- Integrate all together (includes map, user, books, bids, login/register)
+- Bids - Omar
+- map and location are done - Omar
+- Author done - Justin
