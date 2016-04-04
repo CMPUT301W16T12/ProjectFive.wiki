@@ -31,52 +31,39 @@ Plan for Stage 1:
     * Mar 7 to Mar 11
 
 
-Actual for Stage 1:
-- XML Setup
-    * Jen, Justin and Andrew
-    * Feb 28 to Mar 7
-- Basic MVC Setup
-    * Andrew and Omar
-    * Mar 2 to Mar 7
-- Basic Login Functionality
-    * Andrew
-    * Mar 10
-- Book Views and Functionality
-    * Andrew, Omar and Justin
-    * Mar 11 to Mar 13
-- Bidding Functionality
-    * Omar
-    * Mar 14
-
-
-
 Stage 2:
-- Remote Database (potentially ElasticSearch)
+- Remote Database (ElasticSearch)
     * Jen & Andrew
-    * Starting with wrapper
+    * Mar 15 to Mar 20
 - Login and Registration
     * Gemma
+    * Mar 15 to Mar 20
 - Ability to Update User Profile with Database
-    * Gemma & someone (put your name here)
+    * Omar & Justin
+    * Mar 15 to Mar 20
 - Ability to search the Database with Keywords and Statuses
-    *  Jen & Andrew (working towards)
-- Bidding System
-    * Omar - ability to accept or reject bids
-    * Then Bid Notifications - Omar, back end
-- Bidding Views
-    * Stuff the owner has bidded on, only available after database made
+    * Jen & Andrew
+    * Mar 21 to March 31 
+- Bidding System (accept/reject)
+    * Omar 
+    * Mar 21 to 25
+- Bidded/Borrowed Views
     * Justin
+    * Mar 21 to 25
 - Pushing Books Edited Offline to Database when Connected
-    * TBA
+    * Gemma
+    * Mar 21 to 25
 - Owner/Borrower map view (google) after bid selection
     * Omar
+    * Mar 25 to April 1
 - Add photo to book view with camera
     * Justin
+    * Mar 25 to April 1
 - WOW item: different language functionality
     * Omar - Arabic
     * Andrew - French
-- UI imports
-   * Should do at the end, after core functionality completed
+    * April 2 to April 4
+
    
 
 Stage 3 (Future Release Planning):
