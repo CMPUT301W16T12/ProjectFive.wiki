@@ -78,6 +78,7 @@ Stage 2:
 - UI imports
    * Should do at the end, after core functionality completed
    
+
 Stage 3 (Future Release Planning):
 - Login includes matching, valid password.
    * April 10-16
@@ -100,8 +101,11 @@ Stage 3 (Future Release Planning):
    * add payment functionality - Jen, May 1-7
    * add paying menu - Andrew, May 1-7
 - Profile history, allowing users to display their bought and sold items like a selling social network
-   * profile capabilities - Omar, May 1-7
-   * Categorize things to be displayed - Justin, April 1-7
+   * profile capabilities - Omar, May 1-14
+   * Categorize things to be displayed - Justin, Jen May 1-14
+   * display methods - Andrew, Gemma - May 1-14
+- Users can create a personal 'Marketplace' if they are consistently selling multiple items
+   * Personification of profile add-ons - Omar and Andrew,  May 14-28
+   * Personalization capabilities for users of their marketplace - Gemma , May 28
    
-
 
