@@ -79,26 +79,44 @@
 > UI imports - Should do at the end, after core functionality completed
 
 
-** Last Update before completion: March 31, 2016 6:15pm**
+**Last Update before completion: March 31, 2016 6:15pm**
 
 > Urgent: Elastic Search: pulling/pushing to Database (includes UserProfile, Mybook list, search book)
+
 > Integrate all together (includes map, user, books, bids, login/register)
+
 > Testcases
+
 > Offline behavior; push it when online
+
 > Note: 
+
 >  Status on items page?? (not just in the list)
+
 >  replace Owner to their name
+
 >  get notification from received bids
+
 >  bid status on a separate view???
+
 >  5.6.1
+
 >  5.7.1
+
 >  borrowing??
+
 >  returning??
 
 >Done:
+
 > Bids 
+
 > bid button is fixed and works now
+
 > map and location
+
 > Author
+
 > XML content
+
 > photographs/ camera
