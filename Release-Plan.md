@@ -102,7 +102,6 @@ Stage 3 (Future Release Planning):
 - Profile history, allowing users to display their bought and sold items like a selling social network
    * profile capabilities - Omar, May 1-7
    * Categorize things to be displayed - Justin, April 1-7
--
    
 
 
