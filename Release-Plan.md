@@ -77,30 +77,32 @@ Stage 2:
     * Andrew - French
 - UI imports
    * Should do at the end, after core functionality completed
-
-
-
-Actual for Stage 2:
-- Remote Database
-    * Andrew, Omar and Jen
-    * 
-
-- Notifications
-    * Omar and Gemma
-    * April 2
-- Update UML
-    * Jen
-    * April 3
-- Updated Use/Test cases documentation
-    * Gemma
-    
-
-
-
-Future Release Planning:
+   
+Stage 3 (Future Release Planning):
 - Login includes matching, valid password.
+   * April 10-16
+   * Gemma
 - Users can add multiple photos.
-- Owner/Borrower map view shares address so user can enter in map service other than google.
+   * April 10-16 
+   * Omar, Justin
 - In addition to borrowing capability, users can sell used or new books, at a named price or to the highest bid.
+   * add to user options - Gemma, April 24-29
+   * add to database functionality - Andrew, April 10-16
+   * add selling profile type - Jen, April 10-16
+- Search by ISBN number
+   * Andrew
+   * March 17-23
+- in-app messaging to other users if they have signified on their profile they can be contacted
+   * messaging capability- Justin, April 24-29
+   * link users to messages- Omar, April 24-29
+- Users can pay via paypal
+   * Understand paypal and licensing - Gemma , April 30
+   * add payment functionality - Jen, May 1-7
+   * add paying menu - Andrew, May 1-7
+- Profile history, allowing users to display their bought and sold items like a selling social network
+   * profile capabilities - Omar, May 1-7
+   * Categorize things to be displayed - Justin, April 1-7
+-
+   
 
 
