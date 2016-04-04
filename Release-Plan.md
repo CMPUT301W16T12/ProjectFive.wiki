@@ -78,6 +78,29 @@ Stage 2:
 - UI imports
    * Should do at the end, after core functionality completed
 
-"Don't worry about time for this" 
-    - Kent Rasmussen, Lab 11 March 22 18:28
+
+
+Actual for Stage 2:
+- Remote Database
+    * Andrew, Omar and Jen
+    * 
+
+- Notifications
+    * Omar and Gemma
+    * April 2
+- Update UML
+    * Jen
+    * April 3
+- Updated Use/Test cases documentation
+    * Gemma
+    
+
+
+
+Future Release Planning:
+- Login includes matching, valid password.
+- Users can add multiple photos.
+- Owner/Borrower map view shares address so user can enter in map service other than google.
+- In addition to borrowing capability, users can sell used or new books, at a named price or to the highest bid.
+
 
